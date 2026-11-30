@@ -1,5 +1,5 @@
 {
-  "lastArchived": "2026-11-29T17:52:59.271Z",
+  "lastArchived": "2026-11-30T22:36:45.319Z",
   "apartments": [
     {
       "id": "4-studio-1",
@@ -177546,6 +177546,206 @@
       ],
       "delistedDate": "2026-11-28",
       "archivedDate": "2026-11-28"
+    },
+    {
+      "id": "5-1bd-1ba-742-f17",
+      "buildingId": 5,
+      "buildingName": "Avalon North Station",
+      "address": "40 Portland St",
+      "unitType": "oneBed",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "squareFeet": 742,
+      "floor": 17,
+      "availableDate": "1/11/2027",
+      "floorPlan": {
+        "name": "A7-732-742",
+        "sqft": 742
+      },
+      "amenities": [
+        "A7-732-742"
+      ],
+      "features": {
+        "hasWasherDryer": false,
+        "hasBalcony": false,
+        "hasDishwasher": false,
+        "hasAC": false,
+        "hasParkingIncluded": false,
+        "hasGym": false,
+        "hasPool": false,
+        "hasHardwood": false,
+        "isPetFriendly": false
+      },
+      "price": 3860,
+      "source": "AvalonCommunities.com",
+      "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
+      "status": "archived",
+      "lastSeen": "2026-11-29",
+      "createdDate": "2026-10-29",
+      "priceHistory": [
+        {
+          "date": "2026-10-29",
+          "price": 3940,
+          "timestamp": "2026-10-29T16:07:59.426Z"
+        },
+        {
+          "date": "2026-10-30",
+          "price": 3930,
+          "timestamp": "2026-10-30T15:57:22.736Z"
+        },
+        {
+          "date": "2026-10-31",
+          "price": 3925,
+          "timestamp": "2026-10-31T15:20:34.449Z"
+        },
+        {
+          "date": "2026-11-01",
+          "price": 3925,
+          "timestamp": "2026-11-01T16:02:30.868Z"
+        },
+        {
+          "date": "2026-11-02",
+          "price": 3925,
+          "timestamp": "2026-11-02T19:30:32.295Z"
+        },
+        {
+          "date": "2026-11-03",
+          "price": 3925,
+          "timestamp": "2026-11-03T17:04:20.918Z"
+        },
+        {
+          "date": "2026-11-04",
+          "price": 3925,
+          "timestamp": "2026-11-04T17:16:09.975Z"
+        },
+        {
+          "date": "2026-11-05",
+          "price": 3870,
+          "timestamp": "2026-11-05T17:25:30.584Z"
+        },
+        {
+          "date": "2026-11-06",
+          "price": 3880,
+          "timestamp": "2026-11-06T16:47:00.014Z"
+        },
+        {
+          "date": "2026-11-07",
+          "price": 3880,
+          "timestamp": "2026-11-07T15:40:52.207Z"
+        },
+        {
+          "date": "2026-11-08",
+          "price": 3885,
+          "timestamp": "2026-11-08T15:59:35.052Z"
+        },
+        {
+          "date": "2026-11-09",
+          "price": 3890,
+          "timestamp": "2026-11-09T19:50:38.488Z"
+        },
+        {
+          "date": "2026-11-10",
+          "price": 3890,
+          "timestamp": "2026-11-10T17:03:38.422Z"
+        },
+        {
+          "date": "2026-11-11",
+          "price": 3895,
+          "timestamp": "2026-11-11T17:08:43.703Z"
+        },
+        {
+          "date": "2026-11-12",
+          "price": 3895,
+          "timestamp": "2026-11-12T17:36:42.580Z"
+        },
+        {
+          "date": "2026-11-13",
+          "price": 3760,
+          "timestamp": "2026-11-13T17:13:43.459Z"
+        },
+        {
+          "date": "2026-11-14",
+          "price": 3750,
+          "timestamp": "2026-11-14T15:49:35.853Z"
+        },
+        {
+          "date": "2026-11-15",
+          "price": 3750,
+          "timestamp": "2026-11-15T16:22:33.203Z"
+        },
+        {
+          "date": "2026-11-16",
+          "price": 3840,
+          "timestamp": "2026-11-16T19:37:35.654Z"
+        },
+        {
+          "date": "2026-11-17",
+          "price": 3845,
+          "timestamp": "2026-11-17T18:35:21.852Z"
+        },
+        {
+          "date": "2026-11-18",
+          "price": 3830,
+          "timestamp": "2026-11-18T18:04:37.421Z"
+        },
+        {
+          "date": "2026-11-19",
+          "price": 3845,
+          "timestamp": "2026-11-19T18:17:34.160Z"
+        },
+        {
+          "date": "2026-11-20",
+          "price": 3835,
+          "timestamp": "2026-11-20T17:49:29.429Z"
+        },
+        {
+          "date": "2026-11-21",
+          "price": 3835,
+          "timestamp": "2026-11-21T16:48:14.311Z"
+        },
+        {
+          "date": "2026-11-22",
+          "price": 3840,
+          "timestamp": "2026-11-22T17:10:24.309Z"
+        },
+        {
+          "date": "2026-11-23",
+          "price": 3870,
+          "timestamp": "2026-11-23T21:26:58.905Z"
+        },
+        {
+          "date": "2026-11-24",
+          "price": 3865,
+          "timestamp": "2026-11-24T20:10:14.689Z"
+        },
+        {
+          "date": "2026-11-25",
+          "price": 3860,
+          "timestamp": "2026-11-25T19:16:48.495Z"
+        },
+        {
+          "date": "2026-11-26",
+          "price": 3860,
+          "timestamp": "2026-11-26T19:00:51.818Z"
+        },
+        {
+          "date": "2026-11-27",
+          "price": 3860,
+          "timestamp": "2026-11-27T19:00:33.943Z"
+        },
+        {
+          "date": "2026-11-28",
+          "price": 3860,
+          "timestamp": "2026-11-28T17:33:35.899Z"
+        },
+        {
+          "date": "2026-11-29",
+          "price": 3860,
+          "timestamp": "2026-11-29T17:52:59.212Z"
+        }
+      ],
+      "delistedDate": "2026-11-30",
+      "archivedDate": "2026-11-30"
     }
   ]
 }
