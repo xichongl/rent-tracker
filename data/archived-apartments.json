@@ -1,5 +1,5 @@
 {
-  "lastArchived": "2026-12-02T06:56:00.044Z",
+  "lastArchived": "2026-12-03T11:36:42.122Z",
   "apartments": [
     {
       "id": "4-studio-1",
@@ -177916,6 +177916,51 @@
       ],
       "delistedDate": "2026-12-02",
       "archivedDate": "2026-12-02"
+    },
+    {
+      "id": "5-2bd-2ba-1146-f32",
+      "buildingId": 5,
+      "buildingName": "Avalon North Station",
+      "address": "40 Portland St",
+      "unitType": "twoBed",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "squareFeet": 1146,
+      "floor": 32,
+      "availableDate": "2/15/2027",
+      "floorPlan": {
+        "name": "B5-1139-1146-Glass",
+        "sqft": 1146
+      },
+      "amenities": [
+        "B5-1139-1146-Glass"
+      ],
+      "features": {
+        "hasWasherDryer": false,
+        "hasBalcony": false,
+        "hasDishwasher": false,
+        "hasAC": false,
+        "hasParkingIncluded": false,
+        "hasGym": false,
+        "hasPool": false,
+        "hasHardwood": false,
+        "isPetFriendly": false
+      },
+      "price": 5305,
+      "source": "AvalonCommunities.com",
+      "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
+      "status": "archived",
+      "lastSeen": "2026-12-02",
+      "createdDate": "2026-12-02",
+      "priceHistory": [
+        {
+          "date": "2026-12-02",
+          "price": 5305,
+          "timestamp": "2026-12-02T06:56:00.019Z"
+        }
+      ],
+      "delistedDate": "2026-12-03",
+      "archivedDate": "2026-12-03"
     }
   ]
 }
