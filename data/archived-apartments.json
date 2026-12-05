@@ -1,5 +1,5 @@
 {
-  "lastArchived": "2026-12-04T17:59:47.066Z",
+  "lastArchived": "2026-12-05T18:00:52.464Z",
   "apartments": [
     {
       "id": "4-studio-1",
@@ -178621,6 +178621,261 @@
       ],
       "delistedDate": "2026-12-04",
       "archivedDate": "2026-12-04"
+    },
+    {
+      "id": "2-1bd-1ba-721-f15",
+      "buildingId": 2,
+      "buildingName": "Alcott",
+      "address": "35 Lomasney Way",
+      "unitType": "oneBed",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "squareFeet": 721,
+      "floor": 15,
+      "availableDate": "11/25/2026",
+      "floorPlan": {
+        "name": "1 bed - Floor 15",
+        "sqft": 721
+      },
+      "amenities": [
+        "furnished"
+      ],
+      "features": {
+        "hasWasherDryer": false,
+        "hasBalcony": false,
+        "hasDishwasher": false,
+        "hasAC": false,
+        "hasParkingIncluded": false,
+        "hasGym": false,
+        "hasPool": false,
+        "hasHardwood": false,
+        "isPetFriendly": false
+      },
+      "price": 3770,
+      "source": "EquityApartments.com",
+      "url": "https://www.equityapartments.com/boston/west-end/alcott-apartments",
+      "status": "archived",
+      "lastSeen": "2026-11-25",
+      "createdDate": "2026-11-24",
+      "priceHistory": [
+        {
+          "date": "2026-11-24",
+          "price": 3780,
+          "timestamp": "2026-11-24T20:09:50.655Z"
+        },
+        {
+          "date": "2026-11-25",
+          "price": 3770,
+          "timestamp": "2026-11-25T19:16:32.470Z"
+        }
+      ],
+      "delistedDate": "2026-12-05",
+      "archivedDate": "2026-12-05"
+    },
+    {
+      "id": "2-1bd-1ba-728-f25",
+      "buildingId": 2,
+      "buildingName": "Alcott",
+      "address": "35 Lomasney Way",
+      "unitType": "oneBed",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "squareFeet": 728,
+      "floor": 25,
+      "availableDate": "12/17/2026",
+      "floorPlan": {
+        "name": "1 bed - Floor 25",
+        "sqft": 728
+      },
+      "amenities": [
+        "furnished"
+      ],
+      "features": {
+        "hasWasherDryer": false,
+        "hasBalcony": false,
+        "hasDishwasher": false,
+        "hasAC": false,
+        "hasParkingIncluded": false,
+        "hasGym": false,
+        "hasPool": false,
+        "hasHardwood": false,
+        "isPetFriendly": false
+      },
+      "price": 4070,
+      "source": "EquityApartments.com",
+      "url": "https://www.equityapartments.com/boston/west-end/alcott-apartments",
+      "status": "archived",
+      "lastSeen": "2026-11-25",
+      "createdDate": "2026-11-24",
+      "priceHistory": [
+        {
+          "date": "2026-11-24",
+          "price": 4095,
+          "timestamp": "2026-11-24T20:09:50.665Z"
+        },
+        {
+          "date": "2026-11-25",
+          "price": 4070,
+          "timestamp": "2026-11-25T19:16:32.477Z"
+        }
+      ],
+      "delistedDate": "2026-12-05",
+      "archivedDate": "2026-12-05"
+    },
+    {
+      "id": "2-1bd-1ba-1018-f9",
+      "buildingId": 2,
+      "buildingName": "Alcott",
+      "address": "35 Lomasney Way",
+      "unitType": "oneBed",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "squareFeet": 1018,
+      "floor": 9,
+      "availableDate": "11/25/2026",
+      "floorPlan": {
+        "name": "1 bed - Floor 9",
+        "sqft": 1018
+      },
+      "amenities": [
+        "furnished"
+      ],
+      "features": {
+        "hasWasherDryer": false,
+        "hasBalcony": false,
+        "hasDishwasher": false,
+        "hasAC": false,
+        "hasParkingIncluded": false,
+        "hasGym": false,
+        "hasPool": false,
+        "hasHardwood": false,
+        "isPetFriendly": false
+      },
+      "price": 4120,
+      "source": "EquityApartments.com",
+      "url": "https://www.equityapartments.com/boston/west-end/alcott-apartments",
+      "status": "archived",
+      "lastSeen": "2026-11-25",
+      "createdDate": "2026-11-24",
+      "priceHistory": [
+        {
+          "date": "2026-11-24",
+          "price": 4130,
+          "timestamp": "2026-11-24T20:09:50.667Z"
+        },
+        {
+          "date": "2026-11-25",
+          "price": 4120,
+          "timestamp": "2026-11-25T19:16:32.478Z"
+        }
+      ],
+      "delistedDate": "2026-12-05",
+      "archivedDate": "2026-12-05"
+    },
+    {
+      "id": "2-1bd-1ba-862-f13",
+      "buildingId": 2,
+      "buildingName": "Alcott",
+      "address": "35 Lomasney Way",
+      "unitType": "oneBed",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "squareFeet": 862,
+      "floor": 13,
+      "availableDate": "11/25/2026",
+      "floorPlan": {
+        "name": "1 bed - Floor 13",
+        "sqft": 862
+      },
+      "amenities": [
+        "furnished"
+      ],
+      "features": {
+        "hasWasherDryer": false,
+        "hasBalcony": false,
+        "hasDishwasher": false,
+        "hasAC": false,
+        "hasParkingIncluded": false,
+        "hasGym": false,
+        "hasPool": false,
+        "hasHardwood": false,
+        "isPetFriendly": false
+      },
+      "price": 4130,
+      "source": "EquityApartments.com",
+      "url": "https://www.equityapartments.com/boston/west-end/alcott-apartments",
+      "status": "archived",
+      "lastSeen": "2026-11-25",
+      "createdDate": "2026-11-24",
+      "priceHistory": [
+        {
+          "date": "2026-11-24",
+          "price": 4140,
+          "timestamp": "2026-11-24T20:09:50.669Z"
+        },
+        {
+          "date": "2026-11-25",
+          "price": 4130,
+          "timestamp": "2026-11-25T19:16:32.480Z"
+        }
+      ],
+      "delistedDate": "2026-12-05",
+      "archivedDate": "2026-12-05"
+    },
+    {
+      "id": "5-0bd-1ba-460-f14",
+      "buildingId": 5,
+      "buildingName": "Avalon North Station",
+      "address": "40 Portland St",
+      "unitType": "studio",
+      "bedrooms": 0,
+      "bathrooms": 1,
+      "squareFeet": 460,
+      "floor": 14,
+      "availableDate": "12/5/2026",
+      "floorPlan": {
+        "name": "S1-469",
+        "sqft": 460
+      },
+      "amenities": [
+        "S1-469"
+      ],
+      "features": {
+        "hasWasherDryer": false,
+        "hasBalcony": false,
+        "hasDishwasher": false,
+        "hasAC": false,
+        "hasParkingIncluded": false,
+        "hasGym": false,
+        "hasPool": false,
+        "hasHardwood": false,
+        "isPetFriendly": false
+      },
+      "price": 2905,
+      "source": "AvalonCommunities.com",
+      "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
+      "status": "archived",
+      "lastSeen": "2026-12-04",
+      "createdDate": "2026-12-02",
+      "priceHistory": [
+        {
+          "date": "2026-12-02",
+          "price": 2900,
+          "timestamp": "2026-12-02T06:55:59.951Z"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 2895,
+          "timestamp": "2026-12-03T11:36:42.046Z"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 2905,
+          "timestamp": "2026-12-04T17:59:46.934Z"
+        }
+      ],
+      "delistedDate": "2026-12-05",
+      "archivedDate": "2026-12-05"
     }
   ]
 }
