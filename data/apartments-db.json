@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T06:39:43.156Z",
+  "lastUpdated": "2026-12-16T04:20:14.895Z",
   "apartments": {
     "1": [
       {
@@ -7323,11 +7323,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3530,
+        "price": 3540,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-05-31",
         "priceHistory": [
           {
@@ -8314,6 +8314,11 @@
             "date": "2026-12-15",
             "price": 3530,
             "timestamp": "2026-12-15T06:39:43.102Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 3540,
+            "timestamp": "2026-12-16T04:20:14.861Z"
           }
         ]
       },
@@ -8350,7 +8355,7 @@
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-07-21",
         "priceHistory": [
           {
@@ -9082,634 +9087,11 @@
             "date": "2026-12-15",
             "price": 3900,
             "timestamp": "2026-12-15T06:39:43.117Z"
-          }
-        ]
-      },
-      {
-        "id": "5-1bd-1ba-690-f32",
-        "buildingId": 5,
-        "buildingName": "Avalon North Station",
-        "address": "40 Portland St",
-        "unitType": "oneBed",
-        "bedrooms": 1,
-        "bathrooms": 1,
-        "squareFeet": 690,
-        "floor": 32,
-        "availableDate": "12/16/2026",
-        "floorPlan": {
-          "name": "f-A3-684-690",
-          "sqft": 690
-        },
-        "amenities": [
-          "f-A3-684-690"
-        ],
-        "features": {
-          "hasWasherDryer": false,
-          "hasBalcony": false,
-          "hasDishwasher": false,
-          "hasAC": false,
-          "hasParkingIncluded": false,
-          "hasGym": false,
-          "hasPool": false,
-          "hasHardwood": false,
-          "isPetFriendly": false
-        },
-        "price": 3790,
-        "source": "AvalonCommunities.com",
-        "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
-        "status": "active",
-        "lastSeen": "2026-12-15",
-        "createdDate": "2026-08-18",
-        "priceHistory": [
-          {
-            "date": "2026-08-18",
-            "price": 4315,
-            "timestamp": "2026-08-18T09:49:04.967Z"
-          },
-          {
-            "date": "2026-08-19",
-            "price": 4300,
-            "timestamp": "2026-08-19T09:49:58.413Z"
-          },
-          {
-            "date": "2026-08-20",
-            "price": 4300,
-            "timestamp": "2026-08-20T09:50:48.268Z"
-          },
-          {
-            "date": "2026-08-21",
-            "price": 4295,
-            "timestamp": "2026-08-21T09:53:16.514Z"
-          },
-          {
-            "date": "2026-08-22",
-            "price": 4285,
-            "timestamp": "2026-08-22T09:43:13.416Z"
-          },
-          {
-            "date": "2026-08-23",
-            "price": 4275,
-            "timestamp": "2026-08-23T09:43:48.742Z"
-          },
-          {
-            "date": "2026-08-24",
-            "price": 4275,
-            "timestamp": "2026-08-24T10:04:47.616Z"
-          },
-          {
-            "date": "2026-08-25",
-            "price": 4165,
-            "timestamp": "2026-08-25T09:52:28.587Z"
-          },
-          {
-            "date": "2026-08-26",
-            "price": 4165,
-            "timestamp": "2026-08-26T09:57:30.329Z"
-          },
-          {
-            "date": "2026-08-27",
-            "price": 4165,
-            "timestamp": "2026-08-27T19:51:58.508Z"
-          },
-          {
-            "date": "2026-08-28",
-            "price": 4165,
-            "timestamp": "2026-08-28T20:51:19.315Z"
-          },
-          {
-            "date": "2026-08-29",
-            "price": 4165,
-            "timestamp": "2026-08-29T14:30:02.430Z"
-          },
-          {
-            "date": "2026-08-30",
-            "price": 4165,
-            "timestamp": "2026-08-30T14:26:09.922Z"
-          },
-          {
-            "date": "2026-08-31",
-            "price": 4165,
-            "timestamp": "2026-08-31T17:04:52.449Z"
-          },
-          {
-            "date": "2026-09-01",
-            "price": 4165,
-            "timestamp": "2026-09-01T14:09:25.213Z"
-          },
-          {
-            "date": "2026-09-02",
-            "price": 4165,
-            "timestamp": "2026-09-02T13:41:42.194Z"
-          },
-          {
-            "date": "2026-09-03",
-            "price": 4165,
-            "timestamp": "2026-09-03T13:36:13.122Z"
-          },
-          {
-            "date": "2026-09-04",
-            "price": 4165,
-            "timestamp": "2026-09-04T13:33:33.482Z"
-          },
-          {
-            "date": "2026-09-05",
-            "price": 4165,
-            "timestamp": "2026-09-05T12:44:21.520Z"
-          },
-          {
-            "date": "2026-09-06",
-            "price": 4165,
-            "timestamp": "2026-09-06T12:54:16.595Z"
-          },
-          {
-            "date": "2026-09-07",
-            "price": 4165,
-            "timestamp": "2026-09-07T15:04:34.965Z"
-          },
-          {
-            "date": "2026-09-08",
-            "price": 4165,
-            "timestamp": "2026-09-08T13:38:59.993Z"
-          },
-          {
-            "date": "2026-09-09",
-            "price": 4165,
-            "timestamp": "2026-09-09T13:44:20.198Z"
-          },
-          {
-            "date": "2026-09-10",
-            "price": 4165,
-            "timestamp": "2026-09-10T13:36:57.675Z"
-          },
-          {
-            "date": "2026-09-11",
-            "price": 4165,
-            "timestamp": "2026-09-11T13:35:26.283Z"
-          },
-          {
-            "date": "2026-09-12",
-            "price": 4165,
-            "timestamp": "2026-09-12T12:52:36.605Z"
-          },
-          {
-            "date": "2026-09-13",
-            "price": 4165,
-            "timestamp": "2026-09-13T13:49:35.883Z"
-          },
-          {
-            "date": "2026-09-14",
-            "price": 4165,
-            "timestamp": "2026-09-14T15:54:18.413Z"
-          },
-          {
-            "date": "2026-09-15",
-            "price": 4085,
-            "timestamp": "2026-09-15T14:20:25.257Z"
-          },
-          {
-            "date": "2026-09-16",
-            "price": 4085,
-            "timestamp": "2026-09-16T14:12:56.042Z"
-          },
-          {
-            "date": "2026-09-17",
-            "price": 4070,
-            "timestamp": "2026-09-17T14:18:36.277Z"
-          },
-          {
-            "date": "2026-09-18",
-            "price": 4070,
-            "timestamp": "2026-09-18T13:36:55.525Z"
-          },
-          {
-            "date": "2026-09-19",
-            "price": 4070,
-            "timestamp": "2026-09-19T13:10:49.795Z"
-          },
-          {
-            "date": "2026-09-20",
-            "price": 4070,
-            "timestamp": "2026-09-20T13:35:35.268Z"
-          },
-          {
-            "date": "2026-09-21",
-            "price": 4070,
-            "timestamp": "2026-09-21T15:54:56.904Z"
-          },
-          {
-            "date": "2026-09-22",
-            "price": 4070,
-            "timestamp": "2026-09-22T14:03:30.259Z"
-          },
-          {
-            "date": "2026-09-23",
-            "price": 4070,
-            "timestamp": "2026-09-23T14:15:24.279Z"
-          },
-          {
-            "date": "2026-09-24",
-            "price": 4070,
-            "timestamp": "2026-09-24T14:13:38.159Z"
-          },
-          {
-            "date": "2026-09-25",
-            "price": 4070,
-            "timestamp": "2026-09-25T14:37:27.490Z"
-          },
-          {
-            "date": "2026-09-26",
-            "price": 4070,
-            "timestamp": "2026-09-26T13:46:01.006Z"
-          },
-          {
-            "date": "2026-09-27",
-            "price": 4070,
-            "timestamp": "2026-09-27T14:43:00.618Z"
-          },
-          {
-            "date": "2026-09-28",
-            "price": 4070,
-            "timestamp": "2026-09-28T17:40:22.060Z"
-          },
-          {
-            "date": "2026-09-29",
-            "price": 4070,
-            "timestamp": "2026-09-29T15:53:11.689Z"
-          },
-          {
-            "date": "2026-09-30",
-            "price": 4070,
-            "timestamp": "2026-09-30T15:56:30.570Z"
-          },
-          {
-            "date": "2026-10-01",
-            "price": 4070,
-            "timestamp": "2026-10-01T16:28:17.835Z"
-          },
-          {
-            "date": "2026-10-02",
-            "price": 4070,
-            "timestamp": "2026-10-02T15:50:42.855Z"
-          },
-          {
-            "date": "2026-10-03",
-            "price": 4070,
-            "timestamp": "2026-10-03T14:20:02.460Z"
-          },
-          {
-            "date": "2026-10-04",
-            "price": 4085,
-            "timestamp": "2026-10-04T14:48:50.753Z"
-          },
-          {
-            "date": "2026-10-05",
-            "price": 4090,
-            "timestamp": "2026-10-05T18:29:29.810Z"
-          },
-          {
-            "date": "2026-10-06",
-            "price": 4085,
-            "timestamp": "2026-10-06T15:58:34.681Z"
-          },
-          {
-            "date": "2026-10-07",
-            "price": 4100,
-            "timestamp": "2026-10-07T16:29:47.934Z"
-          },
-          {
-            "date": "2026-10-08",
-            "price": 4070,
-            "timestamp": "2026-10-08T16:29:53.445Z"
-          },
-          {
-            "date": "2026-10-09",
-            "price": 4070,
-            "timestamp": "2026-10-09T16:14:15.721Z"
-          },
-          {
-            "date": "2026-10-10",
-            "price": 4120,
-            "timestamp": "2026-10-10T15:24:10.545Z"
-          },
-          {
-            "date": "2026-10-11",
-            "price": 4185,
-            "timestamp": "2026-10-11T15:42:32.602Z"
-          },
-          {
-            "date": "2026-10-12",
-            "price": 4300,
-            "timestamp": "2026-10-12T19:04:23.894Z"
-          },
-          {
-            "date": "2026-10-13",
-            "price": 4285,
-            "timestamp": "2026-10-13T16:58:15.385Z"
-          },
-          {
-            "date": "2026-10-14",
-            "price": 4295,
-            "timestamp": "2026-10-14T14:32:00.697Z"
-          },
-          {
-            "date": "2026-10-15",
-            "price": 4240,
-            "timestamp": "2026-10-15T14:10:57.646Z"
-          },
-          {
-            "date": "2026-10-16",
-            "price": 4190,
-            "timestamp": "2026-10-16T13:58:39.090Z"
-          },
-          {
-            "date": "2026-10-17",
-            "price": 4185,
-            "timestamp": "2026-10-17T12:59:38.337Z"
-          },
-          {
-            "date": "2026-10-18",
-            "price": 4180,
-            "timestamp": "2026-10-18T13:18:59.866Z"
-          },
-          {
-            "date": "2026-10-19",
-            "price": 4200,
-            "timestamp": "2026-10-19T16:28:53.689Z"
-          },
-          {
-            "date": "2026-10-20",
-            "price": 4180,
-            "timestamp": "2026-10-20T14:19:30.654Z"
-          },
-          {
-            "date": "2026-10-21",
-            "price": 4195,
-            "timestamp": "2026-10-21T14:30:46.632Z"
-          },
-          {
-            "date": "2026-10-22",
-            "price": 4050,
-            "timestamp": "2026-10-22T14:31:50.547Z"
-          },
-          {
-            "date": "2026-10-23",
-            "price": 4045,
-            "timestamp": "2026-10-23T14:15:27.140Z"
-          },
-          {
-            "date": "2026-10-24",
-            "price": 4045,
-            "timestamp": "2026-10-24T13:21:12.561Z"
-          },
-          {
-            "date": "2026-10-25",
-            "price": 4045,
-            "timestamp": "2026-10-25T13:44:04.072Z"
-          },
-          {
-            "date": "2026-10-26",
-            "price": 4050,
-            "timestamp": "2026-10-26T16:08:37.134Z"
-          },
-          {
-            "date": "2026-10-27",
-            "price": 4050,
-            "timestamp": "2026-10-27T15:22:27.055Z"
-          },
-          {
-            "date": "2026-10-28",
-            "price": 4085,
-            "timestamp": "2026-10-28T16:04:04.193Z"
-          },
-          {
-            "date": "2026-10-29",
-            "price": 4080,
-            "timestamp": "2026-10-29T16:07:59.427Z"
-          },
-          {
-            "date": "2026-10-30",
-            "price": 4070,
-            "timestamp": "2026-10-30T15:57:22.739Z"
-          },
-          {
-            "date": "2026-10-31",
-            "price": 4065,
-            "timestamp": "2026-10-31T15:20:34.451Z"
-          },
-          {
-            "date": "2026-11-01",
-            "price": 4065,
-            "timestamp": "2026-11-01T16:02:30.870Z"
-          },
-          {
-            "date": "2026-11-02",
-            "price": 4070,
-            "timestamp": "2026-11-02T19:30:32.300Z"
-          },
-          {
-            "date": "2026-11-03",
-            "price": 4065,
-            "timestamp": "2026-11-03T17:04:20.921Z"
-          },
-          {
-            "date": "2026-11-04",
-            "price": 4065,
-            "timestamp": "2026-11-04T17:16:09.977Z"
-          },
-          {
-            "date": "2026-11-05",
-            "price": 4010,
-            "timestamp": "2026-11-05T17:25:30.586Z"
-          },
-          {
-            "date": "2026-11-06",
-            "price": 4035,
-            "timestamp": "2026-11-06T16:47:00.017Z"
-          },
-          {
-            "date": "2026-11-07",
-            "price": 4030,
-            "timestamp": "2026-11-07T15:40:52.222Z"
-          },
-          {
-            "date": "2026-11-08",
-            "price": 4040,
-            "timestamp": "2026-11-08T15:59:35.057Z"
-          },
-          {
-            "date": "2026-11-09",
-            "price": 4070,
-            "timestamp": "2026-11-09T19:50:38.494Z"
-          },
-          {
-            "date": "2026-11-10",
-            "price": 4065,
-            "timestamp": "2026-11-10T17:03:38.429Z"
-          },
-          {
-            "date": "2026-11-11",
-            "price": 4085,
-            "timestamp": "2026-11-11T17:08:43.711Z"
-          },
-          {
-            "date": "2026-11-12",
-            "price": 4140,
-            "timestamp": "2026-11-12T17:36:42.586Z"
-          },
-          {
-            "date": "2026-11-13",
-            "price": 3990,
-            "timestamp": "2026-11-13T17:13:43.465Z"
-          },
-          {
-            "date": "2026-11-14",
-            "price": 3975,
-            "timestamp": "2026-11-14T15:49:35.861Z"
-          },
-          {
-            "date": "2026-11-15",
-            "price": 3950,
-            "timestamp": "2026-11-15T16:22:33.208Z"
-          },
-          {
-            "date": "2026-11-16",
-            "price": 4025,
-            "timestamp": "2026-11-16T19:37:35.658Z"
-          },
-          {
-            "date": "2026-11-17",
-            "price": 4030,
-            "timestamp": "2026-11-17T18:35:21.861Z"
-          },
-          {
-            "date": "2026-11-18",
-            "price": 4020,
-            "timestamp": "2026-11-18T18:04:37.429Z"
-          },
-          {
-            "date": "2026-11-19",
-            "price": 4035,
-            "timestamp": "2026-11-19T18:17:34.174Z"
-          },
-          {
-            "date": "2026-11-20",
-            "price": 4025,
-            "timestamp": "2026-11-20T17:49:29.438Z"
-          },
-          {
-            "date": "2026-11-21",
-            "price": 4025,
-            "timestamp": "2026-11-21T16:48:14.323Z"
-          },
-          {
-            "date": "2026-11-22",
-            "price": 4030,
-            "timestamp": "2026-11-22T17:10:24.314Z"
-          },
-          {
-            "date": "2026-11-23",
-            "price": 4070,
-            "timestamp": "2026-11-23T21:26:58.910Z"
-          },
-          {
-            "date": "2026-11-24",
-            "price": 4065,
-            "timestamp": "2026-11-24T20:10:14.697Z"
-          },
-          {
-            "date": "2026-11-25",
-            "price": 4065,
-            "timestamp": "2026-11-25T19:16:48.503Z"
-          },
-          {
-            "date": "2026-11-26",
-            "price": 4060,
-            "timestamp": "2026-11-26T19:00:51.824Z"
-          },
-          {
-            "date": "2026-11-27",
-            "price": 4060,
-            "timestamp": "2026-11-27T19:00:33.950Z"
-          },
-          {
-            "date": "2026-11-28",
-            "price": 4060,
-            "timestamp": "2026-11-28T17:33:35.908Z"
-          },
-          {
-            "date": "2026-11-29",
-            "price": 4060,
-            "timestamp": "2026-11-29T17:52:59.220Z"
-          },
-          {
-            "date": "2026-11-30",
-            "price": 4055,
-            "timestamp": "2026-11-30T22:36:45.269Z"
-          },
-          {
-            "date": "2026-12-02",
-            "price": 4050,
-            "timestamp": "2026-12-02T06:55:59.984Z"
-          },
-          {
-            "date": "2026-12-03",
-            "price": 3950,
-            "timestamp": "2026-12-03T11:36:42.072Z"
-          },
-          {
-            "date": "2026-12-04",
-            "price": 3950,
-            "timestamp": "2026-12-04T17:59:47.017Z"
-          },
-          {
-            "date": "2026-12-05",
-            "price": 3950,
-            "timestamp": "2026-12-05T18:00:52.398Z"
-          },
-          {
-            "date": "2026-12-06",
-            "price": 3950,
-            "timestamp": "2026-12-06T17:53:50.800Z"
-          },
-          {
-            "date": "2026-12-07",
-            "price": 3935,
-            "timestamp": "2026-12-07T22:53:17.613Z"
-          },
-          {
-            "date": "2026-12-08",
-            "price": 3940,
-            "timestamp": "2026-12-08T21:23:31.883Z"
-          },
-          {
-            "date": "2026-12-10",
-            "price": 3945,
-            "timestamp": "2026-12-10T00:05:52.386Z"
-          },
-          {
-            "date": "2026-12-11",
-            "price": 3770,
-            "timestamp": "2026-12-11T02:38:34.178Z"
-          },
-          {
-            "date": "2026-12-12",
-            "price": 3775,
-            "timestamp": "2026-12-12T02:29:24.136Z"
-          },
-          {
-            "date": "2026-12-13",
-            "price": 3780,
-            "timestamp": "2026-12-13T01:11:26.146Z"
-          },
-          {
-            "date": "2026-12-14",
-            "price": 3785,
-            "timestamp": "2026-12-14T00:55:26.119Z"
           },
           {
-            "date": "2026-12-15",
-            "price": 3790,
-            "timestamp": "2026-12-15T06:39:43.114Z"
+            "date": "2026-12-16",
+            "price": 3900,
+            "timestamp": "2026-12-16T04:20:14.870Z"
           }
         ]
       },
@@ -9723,7 +9105,7 @@
         "bathrooms": 1,
         "squareFeet": 498,
         "floor": 32,
-        "availableDate": "12/15/2026",
+        "availableDate": "12/16/2026",
         "floorPlan": {
           "name": "S3-490-498",
           "sqft": 498
@@ -9742,11 +9124,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3155,
+        "price": 3165,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-08-23",
         "priceHistory": [
           {
@@ -10313,6 +9695,11 @@
             "date": "2026-12-15",
             "price": 3155,
             "timestamp": "2026-12-15T06:39:43.090Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 3165,
+            "timestamp": "2026-12-16T04:20:14.853Z"
           }
         ]
       },
@@ -10349,7 +9736,7 @@
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-08-27",
         "priceHistory": [
           {
@@ -10896,6 +10283,11 @@
             "date": "2026-12-15",
             "price": 3650,
             "timestamp": "2026-12-15T06:39:43.109Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 3650,
+            "timestamp": "2026-12-16T04:20:14.865Z"
           }
         ]
       },
@@ -10928,11 +10320,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3270,
+        "price": 3280,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-09-03",
         "priceHistory": [
           {
@@ -11444,6 +10836,11 @@
             "date": "2026-12-15",
             "price": 3270,
             "timestamp": "2026-12-15T06:39:43.096Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 3280,
+            "timestamp": "2026-12-16T04:20:14.857Z"
           }
         ]
       },
@@ -11457,7 +10854,7 @@
         "bathrooms": 2,
         "squareFeet": 1081,
         "floor": 25,
-        "availableDate": "12/15/2026",
+        "availableDate": "12/16/2026",
         "floorPlan": {
           "name": "B4-1081",
           "sqft": 1081
@@ -11476,11 +10873,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 4440,
+        "price": 4410,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-09-16",
         "priceHistory": [
           {
@@ -11927,6 +11324,11 @@
             "date": "2026-12-15",
             "price": 4440,
             "timestamp": "2026-12-15T06:39:43.139Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 4410,
+            "timestamp": "2026-12-16T04:20:14.883Z"
           }
         ]
       },
@@ -11940,7 +11342,7 @@
         "bathrooms": 2,
         "squareFeet": 1704,
         "floor": 38,
-        "availableDate": "12/15/2026",
+        "availableDate": "12/16/2026",
         "floorPlan": {
           "name": "C2-104-1713-Sig",
           "sqft": 1704
@@ -11963,7 +11365,7 @@
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-09-17",
         "priceHistory": [
           {
@@ -12405,6 +11807,11 @@
             "date": "2026-12-15",
             "price": 9680,
             "timestamp": "2026-12-15T06:39:43.153Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 9680,
+            "timestamp": "2026-12-16T04:20:14.892Z"
           }
         ]
       },
@@ -12441,7 +11848,7 @@
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-10-07",
         "priceHistory": [
           {
@@ -12783,6 +12190,11 @@
             "date": "2026-12-15",
             "price": 3795,
             "timestamp": "2026-12-15T06:39:43.116Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 3795,
+            "timestamp": "2026-12-16T04:20:14.869Z"
           }
         ]
       },
@@ -12815,11 +12227,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 5020,
+        "price": 4990,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-10-15",
         "priceHistory": [
           {
@@ -13121,6 +12533,11 @@
             "date": "2026-12-15",
             "price": 5020,
             "timestamp": "2026-12-15T06:39:43.140Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 4990,
+            "timestamp": "2026-12-16T04:20:14.884Z"
           }
         ]
       },
@@ -13153,11 +12570,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 4030,
+        "price": 4035,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-10-16",
         "priceHistory": [
           {
@@ -13454,6 +12871,11 @@
             "date": "2026-12-15",
             "price": 4030,
             "timestamp": "2026-12-15T06:39:43.121Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 4035,
+            "timestamp": "2026-12-16T04:20:14.872Z"
           }
         ]
       },
@@ -13467,7 +12889,7 @@
         "bathrooms": 1,
         "squareFeet": 690,
         "floor": 33,
-        "availableDate": "12/15/2026",
+        "availableDate": "12/16/2026",
         "floorPlan": {
           "name": "A3-690",
           "sqft": 690
@@ -13490,7 +12912,7 @@
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-10-22",
         "priceHistory": [
           {
@@ -13757,6 +13179,11 @@
             "date": "2026-12-15",
             "price": 3970,
             "timestamp": "2026-12-15T06:39:43.119Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 3970,
+            "timestamp": "2026-12-16T04:20:14.871Z"
           }
         ]
       },
@@ -13793,7 +13220,7 @@
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-10-26",
         "priceHistory": [
           {
@@ -14040,6 +13467,11 @@
             "date": "2026-12-15",
             "price": 5730,
             "timestamp": "2026-12-15T06:39:43.146Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 5730,
+            "timestamp": "2026-12-16T04:20:14.887Z"
           }
         ]
       },
@@ -14072,11 +13504,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3775,
+        "price": 3780,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-10-29",
         "priceHistory": [
           {
@@ -14308,6 +13740,11 @@
             "date": "2026-12-15",
             "price": 3775,
             "timestamp": "2026-12-15T06:39:43.112Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 3780,
+            "timestamp": "2026-12-16T04:20:14.868Z"
           }
         ]
       },
@@ -14340,11 +13777,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3190,
+        "price": 3195,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-10-31",
         "priceHistory": [
           {
@@ -14566,6 +14003,11 @@
             "date": "2026-12-15",
             "price": 3190,
             "timestamp": "2026-12-15T06:39:43.094Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 3195,
+            "timestamp": "2026-12-16T04:20:14.856Z"
           }
         ]
       },
@@ -14598,11 +14040,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 4205,
+        "price": 4185,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-11-02",
         "priceHistory": [
           {
@@ -14814,244 +14256,11 @@
             "date": "2026-12-15",
             "price": 4205,
             "timestamp": "2026-12-15T06:39:43.126Z"
-          }
-        ]
-      },
-      {
-        "id": "5-2bd-2ba-1073-f31",
-        "buildingId": 5,
-        "buildingName": "Avalon North Station",
-        "address": "40 Portland St",
-        "unitType": "twoBed",
-        "bedrooms": 2,
-        "bathrooms": 2,
-        "squareFeet": 1073,
-        "floor": 31,
-        "availableDate": "12/17/2026",
-        "floorPlan": {
-          "name": "B3-1065-1073",
-          "sqft": 1073
-        },
-        "amenities": [
-          "B3-1065-1073"
-        ],
-        "features": {
-          "hasWasherDryer": false,
-          "hasBalcony": false,
-          "hasDishwasher": false,
-          "hasAC": false,
-          "hasParkingIncluded": false,
-          "hasGym": false,
-          "hasPool": false,
-          "hasHardwood": false,
-          "isPetFriendly": false
-        },
-        "price": 4380,
-        "source": "AvalonCommunities.com",
-        "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
-        "status": "active",
-        "lastSeen": "2026-12-15",
-        "createdDate": "2026-11-04",
-        "priceHistory": [
-          {
-            "date": "2026-11-04",
-            "price": 5055,
-            "timestamp": "2026-11-04T17:16:10.002Z"
           },
           {
-            "date": "2026-11-05",
-            "price": 4950,
-            "timestamp": "2026-11-05T17:25:30.608Z"
-          },
-          {
-            "date": "2026-11-06",
-            "price": 4925,
-            "timestamp": "2026-11-06T16:47:00.039Z"
-          },
-          {
-            "date": "2026-11-07",
-            "price": 4895,
-            "timestamp": "2026-11-07T15:40:52.253Z"
-          },
-          {
-            "date": "2026-11-08",
-            "price": 4895,
-            "timestamp": "2026-11-08T15:59:35.092Z"
-          },
-          {
-            "date": "2026-11-09",
-            "price": 4880,
-            "timestamp": "2026-11-09T19:50:38.520Z"
-          },
-          {
-            "date": "2026-11-10",
-            "price": 4875,
-            "timestamp": "2026-11-10T17:03:38.457Z"
-          },
-          {
-            "date": "2026-11-11",
-            "price": 4865,
-            "timestamp": "2026-11-11T17:08:43.743Z"
-          },
-          {
-            "date": "2026-11-12",
-            "price": 4880,
-            "timestamp": "2026-11-12T17:36:42.616Z"
-          },
-          {
-            "date": "2026-11-13",
-            "price": 4745,
-            "timestamp": "2026-11-13T17:13:43.513Z"
-          },
-          {
-            "date": "2026-11-14",
-            "price": 4735,
-            "timestamp": "2026-11-14T15:49:35.885Z"
-          },
-          {
-            "date": "2026-11-15",
-            "price": 4735,
-            "timestamp": "2026-11-15T16:22:33.234Z"
-          },
-          {
-            "date": "2026-11-16",
-            "price": 4740,
-            "timestamp": "2026-11-16T19:37:35.677Z"
-          },
-          {
-            "date": "2026-11-17",
-            "price": 4730,
-            "timestamp": "2026-11-17T18:35:21.892Z"
-          },
-          {
-            "date": "2026-11-18",
-            "price": 4725,
-            "timestamp": "2026-11-18T18:04:37.459Z"
-          },
-          {
-            "date": "2026-11-19",
-            "price": 4780,
-            "timestamp": "2026-11-19T18:17:34.201Z"
-          },
-          {
-            "date": "2026-11-20",
-            "price": 4780,
-            "timestamp": "2026-11-20T17:49:29.489Z"
-          },
-          {
-            "date": "2026-11-21",
-            "price": 4775,
-            "timestamp": "2026-11-21T16:48:14.355Z"
-          },
-          {
-            "date": "2026-11-22",
-            "price": 4775,
-            "timestamp": "2026-11-22T17:10:24.331Z"
-          },
-          {
-            "date": "2026-11-23",
-            "price": 4815,
-            "timestamp": "2026-11-23T21:26:58.928Z"
-          },
-          {
-            "date": "2026-11-24",
-            "price": 4815,
-            "timestamp": "2026-11-24T20:10:14.725Z"
-          },
-          {
-            "date": "2026-11-25",
-            "price": 4795,
-            "timestamp": "2026-11-25T19:16:48.538Z"
-          },
-          {
-            "date": "2026-11-26",
-            "price": 4790,
-            "timestamp": "2026-11-26T19:00:51.850Z"
-          },
-          {
-            "date": "2026-11-27",
-            "price": 4790,
-            "timestamp": "2026-11-27T19:00:33.975Z"
-          },
-          {
-            "date": "2026-11-28",
-            "price": 4795,
-            "timestamp": "2026-11-28T17:33:35.975Z"
-          },
-          {
-            "date": "2026-11-29",
-            "price": 4790,
-            "timestamp": "2026-11-29T17:52:59.249Z"
-          },
-          {
-            "date": "2026-11-30",
-            "price": 4795,
-            "timestamp": "2026-11-30T22:36:45.291Z"
-          },
-          {
-            "date": "2026-12-02",
-            "price": 4795,
-            "timestamp": "2026-12-02T06:56:00.012Z"
-          },
-          {
-            "date": "2026-12-03",
-            "price": 4780,
-            "timestamp": "2026-12-03T11:36:42.101Z"
-          },
-          {
-            "date": "2026-12-04",
-            "price": 4565,
-            "timestamp": "2026-12-04T17:59:47.042Z"
-          },
-          {
-            "date": "2026-12-05",
-            "price": 4560,
-            "timestamp": "2026-12-05T18:00:52.422Z"
-          },
-          {
-            "date": "2026-12-06",
-            "price": 4560,
-            "timestamp": "2026-12-06T17:53:50.825Z"
-          },
-          {
-            "date": "2026-12-07",
-            "price": 4530,
-            "timestamp": "2026-12-07T22:53:17.641Z"
-          },
-          {
-            "date": "2026-12-08",
-            "price": 4520,
-            "timestamp": "2026-12-08T21:23:31.904Z"
-          },
-          {
-            "date": "2026-12-10",
-            "price": 4485,
-            "timestamp": "2026-12-10T00:05:52.409Z"
-          },
-          {
-            "date": "2026-12-11",
-            "price": 4370,
-            "timestamp": "2026-12-11T02:38:34.203Z"
-          },
-          {
-            "date": "2026-12-12",
-            "price": 4380,
-            "timestamp": "2026-12-12T02:29:24.159Z"
-          },
-          {
-            "date": "2026-12-13",
-            "price": 4340,
-            "timestamp": "2026-12-13T01:11:26.164Z"
-          },
-          {
-            "date": "2026-12-14",
-            "price": 4370,
-            "timestamp": "2026-12-14T00:55:26.137Z"
-          },
-          {
-            "date": "2026-12-15",
-            "price": 4380,
-            "timestamp": "2026-12-15T06:39:43.135Z"
+            "date": "2026-12-16",
+            "price": 4185,
+            "timestamp": "2026-12-16T04:20:14.876Z"
           }
         ]
       },
@@ -15084,11 +14293,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 4310,
+        "price": 4280,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-11-07",
         "priceHistory": [
           {
@@ -15275,6 +14484,11 @@
             "date": "2026-12-15",
             "price": 4310,
             "timestamp": "2026-12-15T06:39:43.128Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 4280,
+            "timestamp": "2026-12-16T04:20:14.877Z"
           }
         ]
       },
@@ -15307,11 +14521,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3005,
+        "price": 3010,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-11-11",
         "priceHistory": [
           {
@@ -15478,6 +14692,11 @@
             "date": "2026-12-15",
             "price": 3005,
             "timestamp": "2026-12-15T06:39:43.087Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 3010,
+            "timestamp": "2026-12-16T04:20:14.850Z"
           }
         ]
       },
@@ -15510,11 +14729,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 4375,
+        "price": 4355,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-11-16",
         "priceHistory": [
           {
@@ -15656,6 +14875,11 @@
             "date": "2026-12-15",
             "price": 4375,
             "timestamp": "2026-12-15T06:39:43.133Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 4355,
+            "timestamp": "2026-12-16T04:20:14.881Z"
           }
         ]
       },
@@ -15688,11 +14912,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3670,
+        "price": 3675,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-11-17",
         "priceHistory": [
           {
@@ -15829,6 +15053,11 @@
             "date": "2026-12-15",
             "price": 3670,
             "timestamp": "2026-12-15T06:39:43.110Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 3675,
+            "timestamp": "2026-12-16T04:20:14.866Z"
           }
         ]
       },
@@ -15861,11 +15090,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 4385,
+        "price": 4390,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-11-17",
         "priceHistory": [
           {
@@ -16002,6 +15231,11 @@
             "date": "2026-12-15",
             "price": 4385,
             "timestamp": "2026-12-15T06:39:43.137Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 4390,
+            "timestamp": "2026-12-16T04:20:14.882Z"
           }
         ]
       },
@@ -16034,11 +15268,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3540,
+        "price": 3545,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-11-20",
         "priceHistory": [
           {
@@ -16160,6 +15394,11 @@
             "date": "2026-12-15",
             "price": 3540,
             "timestamp": "2026-12-15T06:39:43.103Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 3545,
+            "timestamp": "2026-12-16T04:20:14.862Z"
           }
         ]
       },
@@ -16173,7 +15412,7 @@
         "bathrooms": 1,
         "squareFeet": 690,
         "floor": 35,
-        "availableDate": "12/15/2026",
+        "availableDate": "12/16/2026",
         "floorPlan": {
           "name": "A3-684-690",
           "sqft": 690
@@ -16196,7 +15435,7 @@
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-11-20",
         "priceHistory": [
           {
@@ -16318,6 +15557,11 @@
             "date": "2026-12-15",
             "price": 4050,
             "timestamp": "2026-12-15T06:39:43.123Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 4050,
+            "timestamp": "2026-12-16T04:20:14.873Z"
           }
         ]
       },
@@ -16350,11 +15594,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 5625,
+        "price": 5624,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-11-20",
         "priceHistory": [
           {
@@ -16476,6 +15720,11 @@
             "date": "2026-12-15",
             "price": 5625,
             "timestamp": "2026-12-15T06:39:43.144Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 5624,
+            "timestamp": "2026-12-16T04:20:14.886Z"
           }
         ]
       },
@@ -16512,7 +15761,7 @@
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-11-22",
         "priceHistory": [
           {
@@ -16624,6 +15873,11 @@
             "date": "2026-12-15",
             "price": 5900,
             "timestamp": "2026-12-15T06:39:43.147Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 5900,
+            "timestamp": "2026-12-16T04:20:14.890Z"
           }
         ]
       },
@@ -16656,11 +15910,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3385,
+        "price": 3390,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-11-23",
         "priceHistory": [
           {
@@ -16767,6 +16021,11 @@
             "date": "2026-12-15",
             "price": 3385,
             "timestamp": "2026-12-15T06:39:43.098Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 3390,
+            "timestamp": "2026-12-16T04:20:14.858Z"
           }
         ]
       },
@@ -16799,11 +16058,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 4360,
+        "price": 4335,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-11-23",
         "priceHistory": [
           {
@@ -16910,6 +16169,11 @@
             "date": "2026-12-15",
             "price": 4360,
             "timestamp": "2026-12-15T06:39:43.132Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 4335,
+            "timestamp": "2026-12-16T04:20:14.879Z"
           }
         ]
       },
@@ -16942,11 +16206,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3040,
+        "price": 3045,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-11-24",
         "priceHistory": [
           {
@@ -17048,6 +16312,11 @@
             "date": "2026-12-15",
             "price": 3040,
             "timestamp": "2026-12-15T06:39:43.088Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 3045,
+            "timestamp": "2026-12-16T04:20:14.852Z"
           }
         ]
       },
@@ -17080,11 +16349,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 5560,
+        "price": 5559,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-11-24",
         "priceHistory": [
           {
@@ -17186,6 +16455,11 @@
             "date": "2026-12-15",
             "price": 5560,
             "timestamp": "2026-12-15T06:39:43.142Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 5559,
+            "timestamp": "2026-12-16T04:20:14.885Z"
           }
         ]
       },
@@ -17199,7 +16473,7 @@
         "bathrooms": 2,
         "squareFeet": 1259,
         "floor": 36,
-        "availableDate": "12/15/2026",
+        "availableDate": "12/16/2026",
         "floorPlan": {
           "name": "B7-1259",
           "sqft": 1259
@@ -17218,11 +16492,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 6070,
+        "price": 6040,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-11-24",
         "priceHistory": [
           {
@@ -17324,6 +16598,11 @@
             "date": "2026-12-15",
             "price": 6070,
             "timestamp": "2026-12-15T06:39:43.151Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 6040,
+            "timestamp": "2026-12-16T04:20:14.891Z"
           }
         ]
       },
@@ -17337,7 +16616,7 @@
         "bathrooms": 2,
         "squareFeet": 1704,
         "floor": 36,
-        "availableDate": "12/15/2026",
+        "availableDate": "12/16/2026",
         "floorPlan": {
           "name": "C2-104-1713-Sig",
           "sqft": 1704
@@ -17360,7 +16639,7 @@
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-11-30",
         "priceHistory": [
           {
@@ -17432,6 +16711,11 @@
             "date": "2026-12-15",
             "price": 10180,
             "timestamp": "2026-12-15T06:39:43.154Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 10180,
+            "timestamp": "2026-12-16T04:20:14.893Z"
           }
         ]
       },
@@ -17464,11 +16748,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3180,
+        "price": 3190,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-12-04",
         "priceHistory": [
           {
@@ -17525,6 +16809,11 @@
             "date": "2026-12-15",
             "price": 3180,
             "timestamp": "2026-12-15T06:39:43.092Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 3190,
+            "timestamp": "2026-12-16T04:20:14.854Z"
           }
         ]
       },
@@ -17557,11 +16846,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3570,
+        "price": 3575,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-12-05",
         "priceHistory": [
           {
@@ -17613,6 +16902,11 @@
             "date": "2026-12-15",
             "price": 3570,
             "timestamp": "2026-12-15T06:39:43.107Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 3575,
+            "timestamp": "2026-12-16T04:20:14.864Z"
           }
         ]
       },
@@ -17626,7 +16920,7 @@
         "bathrooms": 1,
         "squareFeet": 460,
         "floor": 14,
-        "availableDate": "12/15/2026",
+        "availableDate": "12/16/2026",
         "floorPlan": {
           "name": "S1-469",
           "sqft": 460
@@ -17645,11 +16939,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 2860,
+        "price": 2870,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-12-06",
         "priceHistory": [
           {
@@ -17696,6 +16990,11 @@
             "date": "2026-12-15",
             "price": 2860,
             "timestamp": "2026-12-15T06:39:43.084Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 2870,
+            "timestamp": "2026-12-16T04:20:14.849Z"
           }
         ]
       },
@@ -17728,11 +17027,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3515,
+        "price": 3520,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-12-10",
         "priceHistory": [
           {
@@ -17764,6 +17063,11 @@
             "date": "2026-12-15",
             "price": 3515,
             "timestamp": "2026-12-15T06:39:43.099Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 3520,
+            "timestamp": "2026-12-16T04:20:14.859Z"
           }
         ]
       },
@@ -17796,11 +17100,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3540,
+        "price": 3545,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-12-10",
         "priceHistory": [
           {
@@ -17832,6 +17136,11 @@
             "date": "2026-12-15",
             "price": 3540,
             "timestamp": "2026-12-15T06:39:43.105Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 3545,
+            "timestamp": "2026-12-16T04:20:14.863Z"
           }
         ]
       },
@@ -17845,7 +17154,7 @@
         "bathrooms": 1,
         "squareFeet": 773,
         "floor": 35,
-        "availableDate": "12/15/2026",
+        "availableDate": "12/16/2026",
         "floorPlan": {
           "name": "A7-763-773",
           "sqft": 773
@@ -17868,7 +17177,7 @@
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-12-11",
         "priceHistory": [
           {
@@ -17895,6 +17204,11 @@
             "date": "2026-12-15",
             "price": 4315,
             "timestamp": "2026-12-15T06:39:43.130Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 4315,
+            "timestamp": "2026-12-16T04:20:14.878Z"
           }
         ]
       },
@@ -17908,7 +17222,7 @@
         "bathrooms": 2,
         "squareFeet": 1320,
         "floor": 37,
-        "availableDate": "12/15/2026",
+        "availableDate": "12/16/2026",
         "floorPlan": {
           "name": "B8-1320-Sig",
           "sqft": 1320
@@ -17927,11 +17241,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 5930,
+        "price": 5900,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
+        "lastSeen": "2026-12-16",
         "createdDate": "2026-12-12",
         "priceHistory": [
           {
@@ -17953,11 +17267,16 @@
             "date": "2026-12-15",
             "price": 5930,
             "timestamp": "2026-12-15T06:39:43.149Z"
+          },
+          {
+            "date": "2026-12-16",
+            "price": 5900,
+            "timestamp": "2026-12-16T04:20:14.889Z"
           }
         ]
       },
       {
-        "id": "5-2bd-2ba-1039-f24",
+        "id": "5-2bd-2ba-1039-f20",
         "buildingId": 5,
         "buildingName": "Avalon North Station",
         "address": "40 Portland St",
@@ -17965,14 +17284,14 @@
         "bedrooms": 2,
         "bathrooms": 2,
         "squareFeet": 1039,
-        "floor": 24,
+        "floor": 20,
         "availableDate": "12/16/2026",
         "floorPlan": {
-          "name": "B1-1031-1039-HC",
+          "name": "B1-1031-1039",
           "sqft": 1039
         },
         "amenities": [
-          "B1-1031-1039-HC"
+          "B1-1031-1039"
         ],
         "features": {
           "hasWasherDryer": false,
@@ -17985,17 +17304,17 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 4080,
+        "price": 4110,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-15",
-        "createdDate": "2026-12-15",
+        "lastSeen": "2026-12-16",
+        "createdDate": "2026-12-16",
         "priceHistory": [
           {
-            "date": "2026-12-15",
-            "price": 4080,
-            "timestamp": "2026-12-15T06:39:43.125Z"
+            "date": "2026-12-16",
+            "price": 4110,
+            "timestamp": "2026-12-16T04:20:14.875Z"
           }
         ]
       }
