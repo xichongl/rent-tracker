@@ -1,5 +1,5 @@
 {
-  "lastArchived": "2026-12-23T16:39:04.467Z",
+  "lastArchived": "2026-12-24T16:31:17.677Z",
   "apartments": [
     {
       "id": "4-studio-1",
@@ -185491,6 +185491,1121 @@
       ],
       "delistedDate": "2026-12-23",
       "archivedDate": "2026-12-23"
+    },
+    {
+      "id": "1-2bd-2ba-1180-f15",
+      "buildingId": 1,
+      "buildingName": "Emerson Place",
+      "address": "1 Emerson Pl",
+      "unitType": "twoBed",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "squareFeet": 1180,
+      "floor": 15,
+      "availableDate": "11/25/2026",
+      "floorPlan": {
+        "name": "2 bed - Floor 15",
+        "sqft": 1180
+      },
+      "amenities": [
+        "furnished"
+      ],
+      "features": {
+        "hasWasherDryer": false,
+        "hasBalcony": false,
+        "hasDishwasher": false,
+        "hasAC": false,
+        "hasParkingIncluded": false,
+        "hasGym": false,
+        "hasPool": false,
+        "hasHardwood": false,
+        "isPetFriendly": false
+      },
+      "price": 3865,
+      "source": "EquityApartments.com",
+      "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
+      "status": "archived",
+      "lastSeen": "2026-11-25",
+      "createdDate": "2026-07-14",
+      "priceHistory": [
+        {
+          "date": "2026-07-14",
+          "price": 4600,
+          "timestamp": "2026-07-14T10:56:03.518Z"
+        },
+        {
+          "date": "2026-07-16",
+          "price": 4545,
+          "timestamp": "2026-07-16T11:12:31.811Z"
+        },
+        {
+          "date": "2026-07-18",
+          "price": 4535,
+          "timestamp": "2026-07-18T10:42:15.597Z"
+        },
+        {
+          "date": "2026-07-20",
+          "price": 4570,
+          "timestamp": "2026-07-20T11:58:30.070Z"
+        },
+        {
+          "date": "2026-07-21",
+          "price": 4560,
+          "timestamp": "2026-07-21T11:18:41.301Z"
+        },
+        {
+          "date": "2026-07-25",
+          "price": 4485,
+          "timestamp": "2026-07-25T10:44:14.658Z"
+        },
+        {
+          "date": "2026-07-27",
+          "price": 4510,
+          "timestamp": "2026-07-27T12:36:34.874Z"
+        },
+        {
+          "date": "2026-08-01",
+          "price": 4495,
+          "timestamp": "2026-08-01T10:48:35.523Z"
+        },
+        {
+          "date": "2026-08-03",
+          "price": 4550,
+          "timestamp": "2026-08-03T12:35:37.287Z"
+        },
+        {
+          "date": "2026-08-04",
+          "price": 4550,
+          "timestamp": "2026-08-04T11:33:37.167Z"
+        },
+        {
+          "date": "2026-08-06",
+          "price": 4510,
+          "timestamp": "2026-08-06T11:33:24.900Z"
+        },
+        {
+          "date": "2026-08-08",
+          "price": 4505,
+          "timestamp": "2026-08-08T09:54:16.695Z"
+        },
+        {
+          "date": "2026-08-10",
+          "price": 4510,
+          "timestamp": "2026-08-10T10:36:09.281Z"
+        },
+        {
+          "date": "2026-08-11",
+          "price": 4505,
+          "timestamp": "2026-08-11T10:10:27.776Z"
+        },
+        {
+          "date": "2026-08-16",
+          "price": 4485,
+          "timestamp": "2026-08-16T09:42:15.592Z"
+        },
+        {
+          "date": "2026-08-18",
+          "price": 4525,
+          "timestamp": "2026-08-18T09:48:20.337Z"
+        },
+        {
+          "date": "2026-08-19",
+          "price": 4545,
+          "timestamp": "2026-08-19T09:49:21.861Z"
+        },
+        {
+          "date": "2026-08-21",
+          "price": 4510,
+          "timestamp": "2026-08-21T09:52:31.921Z"
+        },
+        {
+          "date": "2026-08-22",
+          "price": 4485,
+          "timestamp": "2026-08-22T09:42:28.292Z"
+        },
+        {
+          "date": "2026-08-25",
+          "price": 4540,
+          "timestamp": "2026-08-25T09:51:43.453Z"
+        },
+        {
+          "date": "2026-08-26",
+          "price": 4540,
+          "timestamp": "2026-08-26T09:57:01.907Z"
+        },
+        {
+          "date": "2026-08-28",
+          "price": 4370,
+          "timestamp": "2026-08-28T20:50:41.698Z"
+        },
+        {
+          "date": "2026-08-30",
+          "price": 4315,
+          "timestamp": "2026-08-30T14:25:34.500Z"
+        },
+        {
+          "date": "2026-08-31",
+          "price": 4325,
+          "timestamp": "2026-08-31T17:04:15.417Z"
+        },
+        {
+          "date": "2026-09-01",
+          "price": 4305,
+          "timestamp": "2026-09-01T14:09:05.780Z"
+        },
+        {
+          "date": "2026-09-04",
+          "price": 4200,
+          "timestamp": "2026-09-04T13:32:48.103Z"
+        },
+        {
+          "date": "2026-09-07",
+          "price": 4210,
+          "timestamp": "2026-09-07T15:03:50.842Z"
+        },
+        {
+          "date": "2026-09-09",
+          "price": 4085,
+          "timestamp": "2026-09-09T13:43:43.414Z"
+        },
+        {
+          "date": "2026-09-11",
+          "price": 4085,
+          "timestamp": "2026-09-11T13:34:40.858Z"
+        },
+        {
+          "date": "2026-09-12",
+          "price": 4085,
+          "timestamp": "2026-09-12T12:51:59.100Z"
+        },
+        {
+          "date": "2026-09-14",
+          "price": 4140,
+          "timestamp": "2026-09-14T15:53:48.588Z"
+        },
+        {
+          "date": "2026-09-15",
+          "price": 4140,
+          "timestamp": "2026-09-15T14:19:49.169Z"
+        },
+        {
+          "date": "2026-09-18",
+          "price": 4025,
+          "timestamp": "2026-09-18T13:36:22.654Z"
+        },
+        {
+          "date": "2026-09-19",
+          "price": 4000,
+          "timestamp": "2026-09-19T13:10:22.337Z"
+        },
+        {
+          "date": "2026-09-20",
+          "price": 4055,
+          "timestamp": "2026-09-20T13:35:16.069Z"
+        },
+        {
+          "date": "2026-10-16",
+          "price": 3930,
+          "timestamp": "2026-10-16T13:57:53.817Z"
+        },
+        {
+          "date": "2026-10-20",
+          "price": 3940,
+          "timestamp": "2026-10-20T14:18:44.552Z"
+        },
+        {
+          "date": "2026-11-25",
+          "price": 3865,
+          "timestamp": "2026-11-25T19:16:27.103Z"
+        }
+      ],
+      "delistedDate": "2026-12-24",
+      "archivedDate": "2026-12-24"
+    },
+    {
+      "id": "1-1bd-1ba-800-f6",
+      "buildingId": 1,
+      "buildingName": "Emerson Place",
+      "address": "1 Emerson Pl",
+      "unitType": "oneBed",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "squareFeet": 800,
+      "floor": 6,
+      "availableDate": "11/25/2026",
+      "floorPlan": {
+        "name": "1 bed - Floor 6",
+        "sqft": 800
+      },
+      "amenities": [
+        "furnished"
+      ],
+      "features": {
+        "hasWasherDryer": false,
+        "hasBalcony": false,
+        "hasDishwasher": false,
+        "hasAC": false,
+        "hasParkingIncluded": false,
+        "hasGym": false,
+        "hasPool": false,
+        "hasHardwood": false,
+        "isPetFriendly": false
+      },
+      "price": 3075,
+      "source": "EquityApartments.com",
+      "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
+      "status": "archived",
+      "lastSeen": "2026-11-25",
+      "createdDate": "2026-07-25",
+      "priceHistory": [
+        {
+          "date": "2026-07-25",
+          "price": 3315,
+          "timestamp": "2026-07-25T10:44:14.632Z"
+        },
+        {
+          "date": "2026-07-27",
+          "price": 3340,
+          "timestamp": "2026-07-27T12:36:34.757Z"
+        },
+        {
+          "date": "2026-08-01",
+          "price": 3190,
+          "timestamp": "2026-08-01T10:48:35.495Z"
+        },
+        {
+          "date": "2026-08-03",
+          "price": 3180,
+          "timestamp": "2026-08-03T12:35:37.261Z"
+        },
+        {
+          "date": "2026-08-04",
+          "price": 3180,
+          "timestamp": "2026-08-04T11:33:37.140Z"
+        },
+        {
+          "date": "2026-08-06",
+          "price": 3055,
+          "timestamp": "2026-08-06T11:33:24.870Z"
+        },
+        {
+          "date": "2026-08-08",
+          "price": 3060,
+          "timestamp": "2026-08-08T09:54:16.671Z"
+        },
+        {
+          "date": "2026-08-10",
+          "price": 3075,
+          "timestamp": "2026-08-10T10:36:09.260Z"
+        },
+        {
+          "date": "2026-08-11",
+          "price": 3060,
+          "timestamp": "2026-08-11T10:10:27.749Z"
+        },
+        {
+          "date": "2026-08-16",
+          "price": 3070,
+          "timestamp": "2026-08-16T09:42:15.571Z"
+        },
+        {
+          "date": "2026-08-18",
+          "price": 3070,
+          "timestamp": "2026-08-18T09:48:20.318Z"
+        },
+        {
+          "date": "2026-08-19",
+          "price": 3220,
+          "timestamp": "2026-08-19T09:49:21.838Z"
+        },
+        {
+          "date": "2026-08-21",
+          "price": 3185,
+          "timestamp": "2026-08-21T09:52:31.899Z"
+        },
+        {
+          "date": "2026-08-22",
+          "price": 3175,
+          "timestamp": "2026-08-22T09:42:28.270Z"
+        },
+        {
+          "date": "2026-08-25",
+          "price": 3200,
+          "timestamp": "2026-08-25T09:51:43.430Z"
+        },
+        {
+          "date": "2026-08-26",
+          "price": 3200,
+          "timestamp": "2026-08-26T09:57:01.882Z"
+        },
+        {
+          "date": "2026-08-28",
+          "price": 3080,
+          "timestamp": "2026-08-28T20:50:41.645Z"
+        },
+        {
+          "date": "2026-08-30",
+          "price": 3065,
+          "timestamp": "2026-08-30T14:25:34.462Z"
+        },
+        {
+          "date": "2026-08-31",
+          "price": 3090,
+          "timestamp": "2026-08-31T17:04:15.389Z"
+        },
+        {
+          "date": "2026-09-01",
+          "price": 3090,
+          "timestamp": "2026-09-01T14:09:05.751Z"
+        },
+        {
+          "date": "2026-09-04",
+          "price": 2945,
+          "timestamp": "2026-09-04T13:32:48.066Z"
+        },
+        {
+          "date": "2026-09-07",
+          "price": 2945,
+          "timestamp": "2026-09-07T15:03:50.816Z"
+        },
+        {
+          "date": "2026-09-09",
+          "price": 2885,
+          "timestamp": "2026-09-09T13:43:43.382Z"
+        },
+        {
+          "date": "2026-09-11",
+          "price": 2885,
+          "timestamp": "2026-09-11T13:34:40.810Z"
+        },
+        {
+          "date": "2026-09-12",
+          "price": 2885,
+          "timestamp": "2026-09-12T12:51:59.040Z"
+        },
+        {
+          "date": "2026-09-14",
+          "price": 2885,
+          "timestamp": "2026-09-14T15:53:48.547Z"
+        },
+        {
+          "date": "2026-09-15",
+          "price": 2885,
+          "timestamp": "2026-09-15T14:19:49.109Z"
+        },
+        {
+          "date": "2026-09-18",
+          "price": 2815,
+          "timestamp": "2026-09-18T13:36:22.594Z"
+        },
+        {
+          "date": "2026-09-19",
+          "price": 2815,
+          "timestamp": "2026-09-19T13:10:22.294Z"
+        },
+        {
+          "date": "2026-09-20",
+          "price": 2815,
+          "timestamp": "2026-09-20T13:35:15.979Z"
+        },
+        {
+          "date": "2026-10-16",
+          "price": 2790,
+          "timestamp": "2026-10-16T13:57:53.775Z"
+        },
+        {
+          "date": "2026-10-20",
+          "price": 2805,
+          "timestamp": "2026-10-20T14:18:44.520Z"
+        },
+        {
+          "date": "2026-11-25",
+          "price": 3075,
+          "timestamp": "2026-11-25T19:16:27.077Z"
+        }
+      ],
+      "delistedDate": "2026-12-24",
+      "archivedDate": "2026-12-24"
+    },
+    {
+      "id": "1-1bd-1ba-910-f20",
+      "buildingId": 1,
+      "buildingName": "Emerson Place",
+      "address": "1 Emerson Pl",
+      "unitType": "oneBed",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "squareFeet": 910,
+      "floor": 20,
+      "availableDate": "1/7/2027",
+      "floorPlan": {
+        "name": "1 bed - Floor 20",
+        "sqft": 910
+      },
+      "amenities": [
+        "furnished"
+      ],
+      "features": {
+        "hasWasherDryer": false,
+        "hasBalcony": false,
+        "hasDishwasher": false,
+        "hasAC": false,
+        "hasParkingIncluded": false,
+        "hasGym": false,
+        "hasPool": false,
+        "hasHardwood": false,
+        "isPetFriendly": false
+      },
+      "price": 3215,
+      "source": "EquityApartments.com",
+      "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
+      "status": "archived",
+      "lastSeen": "2026-11-25",
+      "createdDate": "2026-08-11",
+      "priceHistory": [
+        {
+          "date": "2026-08-11",
+          "price": 3245,
+          "timestamp": "2026-08-11T10:10:27.764Z"
+        },
+        {
+          "date": "2026-08-16",
+          "price": 3225,
+          "timestamp": "2026-08-16T09:42:15.583Z"
+        },
+        {
+          "date": "2026-08-18",
+          "price": 3225,
+          "timestamp": "2026-08-18T09:48:20.330Z"
+        },
+        {
+          "date": "2026-08-19",
+          "price": 3370,
+          "timestamp": "2026-08-19T09:49:21.850Z"
+        },
+        {
+          "date": "2026-08-21",
+          "price": 3335,
+          "timestamp": "2026-08-21T09:52:31.909Z"
+        },
+        {
+          "date": "2026-08-22",
+          "price": 3325,
+          "timestamp": "2026-08-22T09:42:28.281Z"
+        },
+        {
+          "date": "2026-08-25",
+          "price": 3350,
+          "timestamp": "2026-08-25T09:51:43.441Z"
+        },
+        {
+          "date": "2026-08-26",
+          "price": 3350,
+          "timestamp": "2026-08-26T09:57:01.894Z"
+        },
+        {
+          "date": "2026-08-28",
+          "price": 3240,
+          "timestamp": "2026-08-28T20:50:41.665Z"
+        },
+        {
+          "date": "2026-08-30",
+          "price": 3220,
+          "timestamp": "2026-08-30T14:25:34.477Z"
+        },
+        {
+          "date": "2026-08-31",
+          "price": 3245,
+          "timestamp": "2026-08-31T17:04:15.403Z"
+        },
+        {
+          "date": "2026-09-01",
+          "price": 3245,
+          "timestamp": "2026-09-01T14:09:05.765Z"
+        },
+        {
+          "date": "2026-09-04",
+          "price": 3195,
+          "timestamp": "2026-09-04T13:32:48.088Z"
+        },
+        {
+          "date": "2026-09-07",
+          "price": 3190,
+          "timestamp": "2026-09-07T15:03:50.833Z"
+        },
+        {
+          "date": "2026-09-09",
+          "price": 3130,
+          "timestamp": "2026-09-09T13:43:43.402Z"
+        },
+        {
+          "date": "2026-09-11",
+          "price": 3155,
+          "timestamp": "2026-09-11T13:34:40.838Z"
+        },
+        {
+          "date": "2026-09-12",
+          "price": 3145,
+          "timestamp": "2026-09-12T12:51:59.077Z"
+        },
+        {
+          "date": "2026-09-14",
+          "price": 3155,
+          "timestamp": "2026-09-14T15:53:48.572Z"
+        },
+        {
+          "date": "2026-09-15",
+          "price": 3155,
+          "timestamp": "2026-09-15T14:19:49.147Z"
+        },
+        {
+          "date": "2026-09-18",
+          "price": 3065,
+          "timestamp": "2026-09-18T13:36:22.632Z"
+        },
+        {
+          "date": "2026-09-19",
+          "price": 3075,
+          "timestamp": "2026-09-19T13:10:22.321Z"
+        },
+        {
+          "date": "2026-09-20",
+          "price": 3075,
+          "timestamp": "2026-09-20T13:35:16.039Z"
+        },
+        {
+          "date": "2026-10-16",
+          "price": 3070,
+          "timestamp": "2026-10-16T13:57:53.801Z"
+        },
+        {
+          "date": "2026-10-20",
+          "price": 3075,
+          "timestamp": "2026-10-20T14:18:44.540Z"
+        },
+        {
+          "date": "2026-11-25",
+          "price": 3215,
+          "timestamp": "2026-11-25T19:16:27.089Z"
+        }
+      ],
+      "delistedDate": "2026-12-24",
+      "archivedDate": "2026-12-24"
+    },
+    {
+      "id": "1-2bd-2ba-1220-f15",
+      "buildingId": 1,
+      "buildingName": "Emerson Place",
+      "address": "1 Emerson Pl",
+      "unitType": "twoBed",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "squareFeet": 1220,
+      "floor": 15,
+      "availableDate": "11/25/2026",
+      "floorPlan": {
+        "name": "2 bed - Floor 15",
+        "sqft": 1220
+      },
+      "amenities": [
+        "furnished"
+      ],
+      "features": {
+        "hasWasherDryer": false,
+        "hasBalcony": false,
+        "hasDishwasher": false,
+        "hasAC": false,
+        "hasParkingIncluded": false,
+        "hasGym": false,
+        "hasPool": false,
+        "hasHardwood": false,
+        "isPetFriendly": false
+      },
+      "price": 3640,
+      "source": "EquityApartments.com",
+      "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
+      "status": "archived",
+      "lastSeen": "2026-11-25",
+      "createdDate": "2026-08-21",
+      "priceHistory": [
+        {
+          "date": "2026-08-21",
+          "price": 4410,
+          "timestamp": "2026-08-21T09:52:31.917Z"
+        },
+        {
+          "date": "2026-08-22",
+          "price": 4385,
+          "timestamp": "2026-08-22T09:42:28.288Z"
+        },
+        {
+          "date": "2026-08-25",
+          "price": 4440,
+          "timestamp": "2026-08-25T09:51:43.450Z"
+        },
+        {
+          "date": "2026-08-26",
+          "price": 4440,
+          "timestamp": "2026-08-26T09:57:01.904Z"
+        },
+        {
+          "date": "2026-08-28",
+          "price": 4270,
+          "timestamp": "2026-08-28T20:50:41.695Z"
+        },
+        {
+          "date": "2026-08-30",
+          "price": 4215,
+          "timestamp": "2026-08-30T14:25:34.494Z"
+        },
+        {
+          "date": "2026-08-31",
+          "price": 4225,
+          "timestamp": "2026-08-31T17:04:15.414Z"
+        },
+        {
+          "date": "2026-09-01",
+          "price": 4205,
+          "timestamp": "2026-09-01T14:09:05.778Z"
+        },
+        {
+          "date": "2026-09-04",
+          "price": 4100,
+          "timestamp": "2026-09-04T13:32:48.097Z"
+        },
+        {
+          "date": "2026-09-07",
+          "price": 4110,
+          "timestamp": "2026-09-07T15:03:50.838Z"
+        },
+        {
+          "date": "2026-09-09",
+          "price": 3985,
+          "timestamp": "2026-09-09T13:43:43.409Z"
+        },
+        {
+          "date": "2026-09-11",
+          "price": 3985,
+          "timestamp": "2026-09-11T13:34:40.850Z"
+        },
+        {
+          "date": "2026-09-12",
+          "price": 3985,
+          "timestamp": "2026-09-12T12:51:59.091Z"
+        },
+        {
+          "date": "2026-09-14",
+          "price": 4040,
+          "timestamp": "2026-09-14T15:53:48.582Z"
+        },
+        {
+          "date": "2026-09-15",
+          "price": 4040,
+          "timestamp": "2026-09-15T14:19:49.161Z"
+        },
+        {
+          "date": "2026-09-18",
+          "price": 3925,
+          "timestamp": "2026-09-18T13:36:22.648Z"
+        },
+        {
+          "date": "2026-09-19",
+          "price": 3900,
+          "timestamp": "2026-09-19T13:10:22.331Z"
+        },
+        {
+          "date": "2026-09-20",
+          "price": 3955,
+          "timestamp": "2026-09-20T13:35:16.050Z"
+        },
+        {
+          "date": "2026-10-16",
+          "price": 3705,
+          "timestamp": "2026-10-16T13:57:53.806Z"
+        },
+        {
+          "date": "2026-10-20",
+          "price": 3715,
+          "timestamp": "2026-10-20T14:18:44.543Z"
+        },
+        {
+          "date": "2026-11-25",
+          "price": 3640,
+          "timestamp": "2026-11-25T19:16:27.093Z"
+        }
+      ],
+      "delistedDate": "2026-12-24",
+      "archivedDate": "2026-12-24"
+    },
+    {
+      "id": "1-2bd-2ba-1200-f15",
+      "buildingId": 1,
+      "buildingName": "Emerson Place",
+      "address": "1 Emerson Pl",
+      "unitType": "twoBed",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "squareFeet": 1200,
+      "floor": 15,
+      "availableDate": "11/26/2026",
+      "floorPlan": {
+        "name": "2 bed - Floor 15",
+        "sqft": 1200
+      },
+      "amenities": [
+        "furnished"
+      ],
+      "features": {
+        "hasWasherDryer": false,
+        "hasBalcony": false,
+        "hasDishwasher": false,
+        "hasAC": false,
+        "hasParkingIncluded": false,
+        "hasGym": false,
+        "hasPool": false,
+        "hasHardwood": false,
+        "isPetFriendly": false
+      },
+      "price": 3790,
+      "source": "EquityApartments.com",
+      "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
+      "status": "archived",
+      "lastSeen": "2026-11-25",
+      "createdDate": "2026-09-04",
+      "priceHistory": [
+        {
+          "date": "2026-09-04",
+          "price": 4125,
+          "timestamp": "2026-09-04T13:32:48.101Z"
+        },
+        {
+          "date": "2026-09-07",
+          "price": 4130,
+          "timestamp": "2026-09-07T15:03:50.841Z"
+        },
+        {
+          "date": "2026-09-09",
+          "price": 4025,
+          "timestamp": "2026-09-09T13:43:43.412Z"
+        },
+        {
+          "date": "2026-09-11",
+          "price": 4020,
+          "timestamp": "2026-09-11T13:34:40.855Z"
+        },
+        {
+          "date": "2026-09-12",
+          "price": 4020,
+          "timestamp": "2026-09-12T12:51:59.097Z"
+        },
+        {
+          "date": "2026-09-14",
+          "price": 4070,
+          "timestamp": "2026-09-14T15:53:48.586Z"
+        },
+        {
+          "date": "2026-09-15",
+          "price": 4070,
+          "timestamp": "2026-09-15T14:19:49.167Z"
+        },
+        {
+          "date": "2026-09-18",
+          "price": 3950,
+          "timestamp": "2026-09-18T13:36:22.653Z"
+        },
+        {
+          "date": "2026-09-19",
+          "price": 3940,
+          "timestamp": "2026-09-19T13:10:22.335Z"
+        },
+        {
+          "date": "2026-09-20",
+          "price": 3985,
+          "timestamp": "2026-09-20T13:35:16.058Z"
+        },
+        {
+          "date": "2026-10-16",
+          "price": 3855,
+          "timestamp": "2026-10-16T13:57:53.813Z"
+        },
+        {
+          "date": "2026-10-20",
+          "price": 3865,
+          "timestamp": "2026-10-20T14:18:44.549Z"
+        },
+        {
+          "date": "2026-11-25",
+          "price": 3790,
+          "timestamp": "2026-11-25T19:16:27.099Z"
+        }
+      ],
+      "delistedDate": "2026-12-24",
+      "archivedDate": "2026-12-24"
+    },
+    {
+      "id": "1-0bd-1ba-610-f9",
+      "buildingId": 1,
+      "buildingName": "Emerson Place",
+      "address": "1 Emerson Pl",
+      "unitType": "studio",
+      "bedrooms": 0,
+      "bathrooms": 1,
+      "squareFeet": 610,
+      "floor": 9,
+      "availableDate": "12/2/2026",
+      "floorPlan": {
+        "name": "studio - Floor 9",
+        "sqft": 610
+      },
+      "amenities": [
+        "furnished"
+      ],
+      "features": {
+        "hasWasherDryer": false,
+        "hasBalcony": false,
+        "hasDishwasher": false,
+        "hasAC": false,
+        "hasParkingIncluded": false,
+        "hasGym": false,
+        "hasPool": false,
+        "hasHardwood": false,
+        "isPetFriendly": false
+      },
+      "price": 2680,
+      "source": "EquityApartments.com",
+      "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
+      "status": "archived",
+      "lastSeen": "2026-11-25",
+      "createdDate": "2026-10-16",
+      "priceHistory": [
+        {
+          "date": "2026-10-16",
+          "price": 2470,
+          "timestamp": "2026-10-16T13:57:53.764Z"
+        },
+        {
+          "date": "2026-10-20",
+          "price": 2495,
+          "timestamp": "2026-10-20T14:18:44.506Z"
+        },
+        {
+          "date": "2026-11-25",
+          "price": 2680,
+          "timestamp": "2026-11-25T19:16:26.699Z"
+        }
+      ],
+      "delistedDate": "2026-12-24",
+      "archivedDate": "2026-12-24"
+    },
+    {
+      "id": "1-0bd-1ba-610-f12",
+      "buildingId": 1,
+      "buildingName": "Emerson Place",
+      "address": "1 Emerson Pl",
+      "unitType": "studio",
+      "bedrooms": 0,
+      "bathrooms": 1,
+      "squareFeet": 610,
+      "floor": 12,
+      "availableDate": "11/25/2026",
+      "floorPlan": {
+        "name": "studio - Floor 12",
+        "sqft": 610
+      },
+      "amenities": [
+        "furnished"
+      ],
+      "features": {
+        "hasWasherDryer": false,
+        "hasBalcony": false,
+        "hasDishwasher": false,
+        "hasAC": false,
+        "hasParkingIncluded": false,
+        "hasGym": false,
+        "hasPool": false,
+        "hasHardwood": false,
+        "isPetFriendly": false
+      },
+      "price": 2705,
+      "source": "EquityApartments.com",
+      "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
+      "status": "archived",
+      "lastSeen": "2026-11-25",
+      "createdDate": "2026-11-25",
+      "priceHistory": [
+        {
+          "date": "2026-11-25",
+          "price": 2705,
+          "timestamp": "2026-11-25T19:16:26.701Z"
+        }
+      ],
+      "delistedDate": "2026-12-24",
+      "archivedDate": "2026-12-24"
+    },
+    {
+      "id": "1-1bd-1ba-865-f19",
+      "buildingId": 1,
+      "buildingName": "Emerson Place",
+      "address": "1 Emerson Pl",
+      "unitType": "oneBed",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "squareFeet": 865,
+      "floor": 19,
+      "availableDate": "11/30/2026",
+      "floorPlan": {
+        "name": "1 bed - Floor 19",
+        "sqft": 865
+      },
+      "amenities": [
+        "furnished"
+      ],
+      "features": {
+        "hasWasherDryer": false,
+        "hasBalcony": false,
+        "hasDishwasher": false,
+        "hasAC": false,
+        "hasParkingIncluded": false,
+        "hasGym": false,
+        "hasPool": false,
+        "hasHardwood": false,
+        "isPetFriendly": false
+      },
+      "price": 3205,
+      "source": "EquityApartments.com",
+      "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
+      "status": "archived",
+      "lastSeen": "2026-11-25",
+      "createdDate": "2026-11-25",
+      "priceHistory": [
+        {
+          "date": "2026-11-25",
+          "price": 3205,
+          "timestamp": "2026-11-25T19:16:27.087Z"
+        }
+      ],
+      "delistedDate": "2026-12-24",
+      "archivedDate": "2026-12-24"
+    },
+    {
+      "id": "1-1bd-1ba-910-f16",
+      "buildingId": 1,
+      "buildingName": "Emerson Place",
+      "address": "1 Emerson Pl",
+      "unitType": "oneBed",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "squareFeet": 910,
+      "floor": 16,
+      "availableDate": "11/27/2026",
+      "floorPlan": {
+        "name": "1 bed - Floor 16",
+        "sqft": 910
+      },
+      "amenities": [
+        "furnished"
+      ],
+      "features": {
+        "hasWasherDryer": false,
+        "hasBalcony": false,
+        "hasDishwasher": false,
+        "hasAC": false,
+        "hasParkingIncluded": false,
+        "hasGym": false,
+        "hasPool": false,
+        "hasHardwood": false,
+        "isPetFriendly": false
+      },
+      "price": 3260,
+      "source": "EquityApartments.com",
+      "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
+      "status": "archived",
+      "lastSeen": "2026-11-25",
+      "createdDate": "2026-11-25",
+      "priceHistory": [
+        {
+          "date": "2026-11-25",
+          "price": 3260,
+          "timestamp": "2026-11-25T19:16:27.091Z"
+        }
+      ],
+      "delistedDate": "2026-12-24",
+      "archivedDate": "2026-12-24"
+    },
+    {
+      "id": "5-2bd-2ba-1073-f31",
+      "buildingId": 5,
+      "buildingName": "Avalon North Station",
+      "address": "40 Portland St",
+      "unitType": "twoBed",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "squareFeet": 1073,
+      "floor": 31,
+      "availableDate": "12/24/2026",
+      "floorPlan": {
+        "name": "B3-1065-1073",
+        "sqft": 1073
+      },
+      "amenities": [
+        "B3-1065-1073"
+      ],
+      "features": {
+        "hasWasherDryer": false,
+        "hasBalcony": false,
+        "hasDishwasher": false,
+        "hasAC": false,
+        "hasParkingIncluded": false,
+        "hasGym": false,
+        "hasPool": false,
+        "hasHardwood": false,
+        "isPetFriendly": false
+      },
+      "price": 4400,
+      "source": "AvalonCommunities.com",
+      "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
+      "status": "archived",
+      "lastSeen": "2026-12-23",
+      "createdDate": "2026-12-17",
+      "priceHistory": [
+        {
+          "date": "2026-12-17",
+          "price": 4330,
+          "timestamp": "2026-12-17T15:49:55.523Z"
+        },
+        {
+          "date": "2026-12-18",
+          "price": 4335,
+          "timestamp": "2026-12-18T15:47:07.877Z"
+        },
+        {
+          "date": "2026-12-19",
+          "price": 4360,
+          "timestamp": "2026-12-19T15:00:15.652Z"
+        },
+        {
+          "date": "2026-12-20",
+          "price": 4390,
+          "timestamp": "2026-12-20T15:16:08.683Z"
+        },
+        {
+          "date": "2026-12-21",
+          "price": 4360,
+          "timestamp": "2026-12-21T18:58:55.346Z"
+        },
+        {
+          "date": "2026-12-22",
+          "price": 4355,
+          "timestamp": "2026-12-22T16:47:19.122Z"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 4400,
+          "timestamp": "2026-12-23T16:39:04.448Z"
+        }
+      ],
+      "delistedDate": "2026-12-24",
+      "archivedDate": "2026-12-24"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T16:39:04.465Z",
+  "lastUpdated": "2026-12-24T16:31:17.676Z",
   "apartments": {
     "1": [
       {
@@ -12,7 +12,7 @@
         "bathrooms": 1,
         "squareFeet": 665,
         "floor": 12,
-        "availableDate": "11/25/2026",
+        "availableDate": "12/24/2026",
         "floorPlan": {
           "name": "studio - Floor 12",
           "sqft": 665
@@ -31,11 +31,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 2905,
+        "price": 2870,
         "source": "EquityApartments.com",
         "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
         "status": "active",
-        "lastSeen": "2026-11-25",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-05-20",
         "priceHistory": [
           {
@@ -387,6 +387,11 @@
             "date": "2026-11-25",
             "price": 2905,
             "timestamp": "2026-11-25T19:16:26.705Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 2870,
+            "timestamp": "2026-12-24T16:30:34.146Z"
           }
         ]
       },
@@ -400,7 +405,7 @@
         "bathrooms": 1,
         "squareFeet": 855,
         "floor": 12,
-        "availableDate": "11/25/2026",
+        "availableDate": "12/24/2026",
         "floorPlan": {
           "name": "1 bed - Floor 12",
           "sqft": 855
@@ -419,11 +424,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3140,
+        "price": 3150,
         "source": "EquityApartments.com",
         "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
         "status": "active",
-        "lastSeen": "2026-11-25",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-07-02",
         "priceHistory": [
           {
@@ -645,6 +650,11 @@
             "date": "2026-11-25",
             "price": 3140,
             "timestamp": "2026-11-25T19:16:27.084Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3150,
+            "timestamp": "2026-12-24T16:30:34.167Z"
           }
         ]
       },
@@ -658,7 +668,7 @@
         "bathrooms": 1,
         "squareFeet": 865,
         "floor": 18,
-        "availableDate": "11/25/2026",
+        "availableDate": "12/24/2026",
         "floorPlan": {
           "name": "1 bed - Floor 18",
           "sqft": 865
@@ -677,11 +687,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3205,
+        "price": 3215,
         "source": "EquityApartments.com",
         "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
         "status": "active",
-        "lastSeen": "2026-11-25",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-07-02",
         "priceHistory": [
           {
@@ -903,234 +913,11 @@
             "date": "2026-11-25",
             "price": 3205,
             "timestamp": "2026-11-25T19:16:27.085Z"
-          }
-        ]
-      },
-      {
-        "id": "1-2bd-2ba-1180-f15",
-        "buildingId": 1,
-        "buildingName": "Emerson Place",
-        "address": "1 Emerson Pl",
-        "unitType": "twoBed",
-        "bedrooms": 2,
-        "bathrooms": 2,
-        "squareFeet": 1180,
-        "floor": 15,
-        "availableDate": "11/25/2026",
-        "floorPlan": {
-          "name": "2 bed - Floor 15",
-          "sqft": 1180
-        },
-        "amenities": [
-          "furnished"
-        ],
-        "features": {
-          "hasWasherDryer": false,
-          "hasBalcony": false,
-          "hasDishwasher": false,
-          "hasAC": false,
-          "hasParkingIncluded": false,
-          "hasGym": false,
-          "hasPool": false,
-          "hasHardwood": false,
-          "isPetFriendly": false
-        },
-        "price": 3865,
-        "source": "EquityApartments.com",
-        "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
-        "status": "active",
-        "lastSeen": "2026-11-25",
-        "createdDate": "2026-07-14",
-        "priceHistory": [
-          {
-            "date": "2026-07-14",
-            "price": 4600,
-            "timestamp": "2026-07-14T10:56:03.518Z"
           },
           {
-            "date": "2026-07-16",
-            "price": 4545,
-            "timestamp": "2026-07-16T11:12:31.811Z"
-          },
-          {
-            "date": "2026-07-18",
-            "price": 4535,
-            "timestamp": "2026-07-18T10:42:15.597Z"
-          },
-          {
-            "date": "2026-07-20",
-            "price": 4570,
-            "timestamp": "2026-07-20T11:58:30.070Z"
-          },
-          {
-            "date": "2026-07-21",
-            "price": 4560,
-            "timestamp": "2026-07-21T11:18:41.301Z"
-          },
-          {
-            "date": "2026-07-25",
-            "price": 4485,
-            "timestamp": "2026-07-25T10:44:14.658Z"
-          },
-          {
-            "date": "2026-07-27",
-            "price": 4510,
-            "timestamp": "2026-07-27T12:36:34.874Z"
-          },
-          {
-            "date": "2026-08-01",
-            "price": 4495,
-            "timestamp": "2026-08-01T10:48:35.523Z"
-          },
-          {
-            "date": "2026-08-03",
-            "price": 4550,
-            "timestamp": "2026-08-03T12:35:37.287Z"
-          },
-          {
-            "date": "2026-08-04",
-            "price": 4550,
-            "timestamp": "2026-08-04T11:33:37.167Z"
-          },
-          {
-            "date": "2026-08-06",
-            "price": 4510,
-            "timestamp": "2026-08-06T11:33:24.900Z"
-          },
-          {
-            "date": "2026-08-08",
-            "price": 4505,
-            "timestamp": "2026-08-08T09:54:16.695Z"
-          },
-          {
-            "date": "2026-08-10",
-            "price": 4510,
-            "timestamp": "2026-08-10T10:36:09.281Z"
-          },
-          {
-            "date": "2026-08-11",
-            "price": 4505,
-            "timestamp": "2026-08-11T10:10:27.776Z"
-          },
-          {
-            "date": "2026-08-16",
-            "price": 4485,
-            "timestamp": "2026-08-16T09:42:15.592Z"
-          },
-          {
-            "date": "2026-08-18",
-            "price": 4525,
-            "timestamp": "2026-08-18T09:48:20.337Z"
-          },
-          {
-            "date": "2026-08-19",
-            "price": 4545,
-            "timestamp": "2026-08-19T09:49:21.861Z"
-          },
-          {
-            "date": "2026-08-21",
-            "price": 4510,
-            "timestamp": "2026-08-21T09:52:31.921Z"
-          },
-          {
-            "date": "2026-08-22",
-            "price": 4485,
-            "timestamp": "2026-08-22T09:42:28.292Z"
-          },
-          {
-            "date": "2026-08-25",
-            "price": 4540,
-            "timestamp": "2026-08-25T09:51:43.453Z"
-          },
-          {
-            "date": "2026-08-26",
-            "price": 4540,
-            "timestamp": "2026-08-26T09:57:01.907Z"
-          },
-          {
-            "date": "2026-08-28",
-            "price": 4370,
-            "timestamp": "2026-08-28T20:50:41.698Z"
-          },
-          {
-            "date": "2026-08-30",
-            "price": 4315,
-            "timestamp": "2026-08-30T14:25:34.500Z"
-          },
-          {
-            "date": "2026-08-31",
-            "price": 4325,
-            "timestamp": "2026-08-31T17:04:15.417Z"
-          },
-          {
-            "date": "2026-09-01",
-            "price": 4305,
-            "timestamp": "2026-09-01T14:09:05.780Z"
-          },
-          {
-            "date": "2026-09-04",
-            "price": 4200,
-            "timestamp": "2026-09-04T13:32:48.103Z"
-          },
-          {
-            "date": "2026-09-07",
-            "price": 4210,
-            "timestamp": "2026-09-07T15:03:50.842Z"
-          },
-          {
-            "date": "2026-09-09",
-            "price": 4085,
-            "timestamp": "2026-09-09T13:43:43.414Z"
-          },
-          {
-            "date": "2026-09-11",
-            "price": 4085,
-            "timestamp": "2026-09-11T13:34:40.858Z"
-          },
-          {
-            "date": "2026-09-12",
-            "price": 4085,
-            "timestamp": "2026-09-12T12:51:59.100Z"
-          },
-          {
-            "date": "2026-09-14",
-            "price": 4140,
-            "timestamp": "2026-09-14T15:53:48.588Z"
-          },
-          {
-            "date": "2026-09-15",
-            "price": 4140,
-            "timestamp": "2026-09-15T14:19:49.169Z"
-          },
-          {
-            "date": "2026-09-18",
-            "price": 4025,
-            "timestamp": "2026-09-18T13:36:22.654Z"
-          },
-          {
-            "date": "2026-09-19",
-            "price": 4000,
-            "timestamp": "2026-09-19T13:10:22.337Z"
-          },
-          {
-            "date": "2026-09-20",
-            "price": 4055,
-            "timestamp": "2026-09-20T13:35:16.069Z"
-          },
-          {
-            "date": "2026-10-16",
-            "price": 3930,
-            "timestamp": "2026-10-16T13:57:53.817Z"
-          },
-          {
-            "date": "2026-10-20",
-            "price": 3940,
-            "timestamp": "2026-10-20T14:18:44.552Z"
-          },
-          {
-            "date": "2026-11-25",
-            "price": 3865,
-            "timestamp": "2026-11-25T19:16:27.103Z"
+            "date": "2026-12-24",
+            "price": 3215,
+            "timestamp": "2026-12-24T16:30:34.172Z"
           }
         ]
       },
@@ -1144,7 +931,7 @@
         "bathrooms": 1,
         "squareFeet": 865,
         "floor": 5,
-        "availableDate": "11/25/2026",
+        "availableDate": "12/24/2026",
         "floorPlan": {
           "name": "1 bed - Floor 5",
           "sqft": 865
@@ -1163,11 +950,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3125,
+        "price": 3135,
         "source": "EquityApartments.com",
         "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
         "status": "active",
-        "lastSeen": "2026-11-25",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-07-16",
         "priceHistory": [
           {
@@ -1354,372 +1141,11 @@
             "date": "2026-11-25",
             "price": 3125,
             "timestamp": "2026-11-25T19:16:27.082Z"
-          }
-        ]
-      },
-      {
-        "id": "1-1bd-1ba-800-f6",
-        "buildingId": 1,
-        "buildingName": "Emerson Place",
-        "address": "1 Emerson Pl",
-        "unitType": "oneBed",
-        "bedrooms": 1,
-        "bathrooms": 1,
-        "squareFeet": 800,
-        "floor": 6,
-        "availableDate": "11/25/2026",
-        "floorPlan": {
-          "name": "1 bed - Floor 6",
-          "sqft": 800
-        },
-        "amenities": [
-          "furnished"
-        ],
-        "features": {
-          "hasWasherDryer": false,
-          "hasBalcony": false,
-          "hasDishwasher": false,
-          "hasAC": false,
-          "hasParkingIncluded": false,
-          "hasGym": false,
-          "hasPool": false,
-          "hasHardwood": false,
-          "isPetFriendly": false
-        },
-        "price": 3075,
-        "source": "EquityApartments.com",
-        "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
-        "status": "active",
-        "lastSeen": "2026-11-25",
-        "createdDate": "2026-07-25",
-        "priceHistory": [
-          {
-            "date": "2026-07-25",
-            "price": 3315,
-            "timestamp": "2026-07-25T10:44:14.632Z"
           },
           {
-            "date": "2026-07-27",
-            "price": 3340,
-            "timestamp": "2026-07-27T12:36:34.757Z"
-          },
-          {
-            "date": "2026-08-01",
-            "price": 3190,
-            "timestamp": "2026-08-01T10:48:35.495Z"
-          },
-          {
-            "date": "2026-08-03",
-            "price": 3180,
-            "timestamp": "2026-08-03T12:35:37.261Z"
-          },
-          {
-            "date": "2026-08-04",
-            "price": 3180,
-            "timestamp": "2026-08-04T11:33:37.140Z"
-          },
-          {
-            "date": "2026-08-06",
-            "price": 3055,
-            "timestamp": "2026-08-06T11:33:24.870Z"
-          },
-          {
-            "date": "2026-08-08",
-            "price": 3060,
-            "timestamp": "2026-08-08T09:54:16.671Z"
-          },
-          {
-            "date": "2026-08-10",
-            "price": 3075,
-            "timestamp": "2026-08-10T10:36:09.260Z"
-          },
-          {
-            "date": "2026-08-11",
-            "price": 3060,
-            "timestamp": "2026-08-11T10:10:27.749Z"
-          },
-          {
-            "date": "2026-08-16",
-            "price": 3070,
-            "timestamp": "2026-08-16T09:42:15.571Z"
-          },
-          {
-            "date": "2026-08-18",
-            "price": 3070,
-            "timestamp": "2026-08-18T09:48:20.318Z"
-          },
-          {
-            "date": "2026-08-19",
-            "price": 3220,
-            "timestamp": "2026-08-19T09:49:21.838Z"
-          },
-          {
-            "date": "2026-08-21",
-            "price": 3185,
-            "timestamp": "2026-08-21T09:52:31.899Z"
-          },
-          {
-            "date": "2026-08-22",
-            "price": 3175,
-            "timestamp": "2026-08-22T09:42:28.270Z"
-          },
-          {
-            "date": "2026-08-25",
-            "price": 3200,
-            "timestamp": "2026-08-25T09:51:43.430Z"
-          },
-          {
-            "date": "2026-08-26",
-            "price": 3200,
-            "timestamp": "2026-08-26T09:57:01.882Z"
-          },
-          {
-            "date": "2026-08-28",
-            "price": 3080,
-            "timestamp": "2026-08-28T20:50:41.645Z"
-          },
-          {
-            "date": "2026-08-30",
-            "price": 3065,
-            "timestamp": "2026-08-30T14:25:34.462Z"
-          },
-          {
-            "date": "2026-08-31",
-            "price": 3090,
-            "timestamp": "2026-08-31T17:04:15.389Z"
-          },
-          {
-            "date": "2026-09-01",
-            "price": 3090,
-            "timestamp": "2026-09-01T14:09:05.751Z"
-          },
-          {
-            "date": "2026-09-04",
-            "price": 2945,
-            "timestamp": "2026-09-04T13:32:48.066Z"
-          },
-          {
-            "date": "2026-09-07",
-            "price": 2945,
-            "timestamp": "2026-09-07T15:03:50.816Z"
-          },
-          {
-            "date": "2026-09-09",
-            "price": 2885,
-            "timestamp": "2026-09-09T13:43:43.382Z"
-          },
-          {
-            "date": "2026-09-11",
-            "price": 2885,
-            "timestamp": "2026-09-11T13:34:40.810Z"
-          },
-          {
-            "date": "2026-09-12",
-            "price": 2885,
-            "timestamp": "2026-09-12T12:51:59.040Z"
-          },
-          {
-            "date": "2026-09-14",
-            "price": 2885,
-            "timestamp": "2026-09-14T15:53:48.547Z"
-          },
-          {
-            "date": "2026-09-15",
-            "price": 2885,
-            "timestamp": "2026-09-15T14:19:49.109Z"
-          },
-          {
-            "date": "2026-09-18",
-            "price": 2815,
-            "timestamp": "2026-09-18T13:36:22.594Z"
-          },
-          {
-            "date": "2026-09-19",
-            "price": 2815,
-            "timestamp": "2026-09-19T13:10:22.294Z"
-          },
-          {
-            "date": "2026-09-20",
-            "price": 2815,
-            "timestamp": "2026-09-20T13:35:15.979Z"
-          },
-          {
-            "date": "2026-10-16",
-            "price": 2790,
-            "timestamp": "2026-10-16T13:57:53.775Z"
-          },
-          {
-            "date": "2026-10-20",
-            "price": 2805,
-            "timestamp": "2026-10-20T14:18:44.520Z"
-          },
-          {
-            "date": "2026-11-25",
-            "price": 3075,
-            "timestamp": "2026-11-25T19:16:27.077Z"
-          }
-        ]
-      },
-      {
-        "id": "1-1bd-1ba-910-f20",
-        "buildingId": 1,
-        "buildingName": "Emerson Place",
-        "address": "1 Emerson Pl",
-        "unitType": "oneBed",
-        "bedrooms": 1,
-        "bathrooms": 1,
-        "squareFeet": 910,
-        "floor": 20,
-        "availableDate": "1/7/2027",
-        "floorPlan": {
-          "name": "1 bed - Floor 20",
-          "sqft": 910
-        },
-        "amenities": [
-          "furnished"
-        ],
-        "features": {
-          "hasWasherDryer": false,
-          "hasBalcony": false,
-          "hasDishwasher": false,
-          "hasAC": false,
-          "hasParkingIncluded": false,
-          "hasGym": false,
-          "hasPool": false,
-          "hasHardwood": false,
-          "isPetFriendly": false
-        },
-        "price": 3215,
-        "source": "EquityApartments.com",
-        "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
-        "status": "active",
-        "lastSeen": "2026-11-25",
-        "createdDate": "2026-08-11",
-        "priceHistory": [
-          {
-            "date": "2026-08-11",
-            "price": 3245,
-            "timestamp": "2026-08-11T10:10:27.764Z"
-          },
-          {
-            "date": "2026-08-16",
-            "price": 3225,
-            "timestamp": "2026-08-16T09:42:15.583Z"
-          },
-          {
-            "date": "2026-08-18",
-            "price": 3225,
-            "timestamp": "2026-08-18T09:48:20.330Z"
-          },
-          {
-            "date": "2026-08-19",
-            "price": 3370,
-            "timestamp": "2026-08-19T09:49:21.850Z"
-          },
-          {
-            "date": "2026-08-21",
-            "price": 3335,
-            "timestamp": "2026-08-21T09:52:31.909Z"
-          },
-          {
-            "date": "2026-08-22",
-            "price": 3325,
-            "timestamp": "2026-08-22T09:42:28.281Z"
-          },
-          {
-            "date": "2026-08-25",
-            "price": 3350,
-            "timestamp": "2026-08-25T09:51:43.441Z"
-          },
-          {
-            "date": "2026-08-26",
-            "price": 3350,
-            "timestamp": "2026-08-26T09:57:01.894Z"
-          },
-          {
-            "date": "2026-08-28",
-            "price": 3240,
-            "timestamp": "2026-08-28T20:50:41.665Z"
-          },
-          {
-            "date": "2026-08-30",
-            "price": 3220,
-            "timestamp": "2026-08-30T14:25:34.477Z"
-          },
-          {
-            "date": "2026-08-31",
-            "price": 3245,
-            "timestamp": "2026-08-31T17:04:15.403Z"
-          },
-          {
-            "date": "2026-09-01",
-            "price": 3245,
-            "timestamp": "2026-09-01T14:09:05.765Z"
-          },
-          {
-            "date": "2026-09-04",
-            "price": 3195,
-            "timestamp": "2026-09-04T13:32:48.088Z"
-          },
-          {
-            "date": "2026-09-07",
-            "price": 3190,
-            "timestamp": "2026-09-07T15:03:50.833Z"
-          },
-          {
-            "date": "2026-09-09",
-            "price": 3130,
-            "timestamp": "2026-09-09T13:43:43.402Z"
-          },
-          {
-            "date": "2026-09-11",
-            "price": 3155,
-            "timestamp": "2026-09-11T13:34:40.838Z"
-          },
-          {
-            "date": "2026-09-12",
-            "price": 3145,
-            "timestamp": "2026-09-12T12:51:59.077Z"
-          },
-          {
-            "date": "2026-09-14",
-            "price": 3155,
-            "timestamp": "2026-09-14T15:53:48.572Z"
-          },
-          {
-            "date": "2026-09-15",
-            "price": 3155,
-            "timestamp": "2026-09-15T14:19:49.147Z"
-          },
-          {
-            "date": "2026-09-18",
-            "price": 3065,
-            "timestamp": "2026-09-18T13:36:22.632Z"
-          },
-          {
-            "date": "2026-09-19",
-            "price": 3075,
-            "timestamp": "2026-09-19T13:10:22.321Z"
-          },
-          {
-            "date": "2026-09-20",
-            "price": 3075,
-            "timestamp": "2026-09-20T13:35:16.039Z"
-          },
-          {
-            "date": "2026-10-16",
-            "price": 3070,
-            "timestamp": "2026-10-16T13:57:53.801Z"
-          },
-          {
-            "date": "2026-10-20",
-            "price": 3075,
-            "timestamp": "2026-10-20T14:18:44.540Z"
-          },
-          {
-            "date": "2026-11-25",
-            "price": 3215,
-            "timestamp": "2026-11-25T19:16:27.089Z"
+            "date": "2026-12-24",
+            "price": 3135,
+            "timestamp": "2026-12-24T16:30:34.164Z"
           }
         ]
       },
@@ -1733,7 +1159,7 @@
         "bathrooms": 2,
         "squareFeet": 1200,
         "floor": 12,
-        "availableDate": "11/25/2026",
+        "availableDate": "12/24/2026",
         "floorPlan": {
           "name": "2 bed - Floor 12",
           "sqft": 1200
@@ -1752,11 +1178,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3770,
+        "price": 3960,
         "source": "EquityApartments.com",
         "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
         "status": "active",
-        "lastSeen": "2026-11-25",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-08-16",
         "priceHistory": [
           {
@@ -1878,149 +1304,11 @@
             "date": "2026-11-25",
             "price": 3770,
             "timestamp": "2026-11-25T19:16:27.097Z"
-          }
-        ]
-      },
-      {
-        "id": "1-2bd-2ba-1220-f15",
-        "buildingId": 1,
-        "buildingName": "Emerson Place",
-        "address": "1 Emerson Pl",
-        "unitType": "twoBed",
-        "bedrooms": 2,
-        "bathrooms": 2,
-        "squareFeet": 1220,
-        "floor": 15,
-        "availableDate": "11/25/2026",
-        "floorPlan": {
-          "name": "2 bed - Floor 15",
-          "sqft": 1220
-        },
-        "amenities": [
-          "furnished"
-        ],
-        "features": {
-          "hasWasherDryer": false,
-          "hasBalcony": false,
-          "hasDishwasher": false,
-          "hasAC": false,
-          "hasParkingIncluded": false,
-          "hasGym": false,
-          "hasPool": false,
-          "hasHardwood": false,
-          "isPetFriendly": false
-        },
-        "price": 3640,
-        "source": "EquityApartments.com",
-        "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
-        "status": "active",
-        "lastSeen": "2026-11-25",
-        "createdDate": "2026-08-21",
-        "priceHistory": [
-          {
-            "date": "2026-08-21",
-            "price": 4410,
-            "timestamp": "2026-08-21T09:52:31.917Z"
           },
           {
-            "date": "2026-08-22",
-            "price": 4385,
-            "timestamp": "2026-08-22T09:42:28.288Z"
-          },
-          {
-            "date": "2026-08-25",
-            "price": 4440,
-            "timestamp": "2026-08-25T09:51:43.450Z"
-          },
-          {
-            "date": "2026-08-26",
-            "price": 4440,
-            "timestamp": "2026-08-26T09:57:01.904Z"
-          },
-          {
-            "date": "2026-08-28",
-            "price": 4270,
-            "timestamp": "2026-08-28T20:50:41.695Z"
-          },
-          {
-            "date": "2026-08-30",
-            "price": 4215,
-            "timestamp": "2026-08-30T14:25:34.494Z"
-          },
-          {
-            "date": "2026-08-31",
-            "price": 4225,
-            "timestamp": "2026-08-31T17:04:15.414Z"
-          },
-          {
-            "date": "2026-09-01",
-            "price": 4205,
-            "timestamp": "2026-09-01T14:09:05.778Z"
-          },
-          {
-            "date": "2026-09-04",
-            "price": 4100,
-            "timestamp": "2026-09-04T13:32:48.097Z"
-          },
-          {
-            "date": "2026-09-07",
-            "price": 4110,
-            "timestamp": "2026-09-07T15:03:50.838Z"
-          },
-          {
-            "date": "2026-09-09",
-            "price": 3985,
-            "timestamp": "2026-09-09T13:43:43.409Z"
-          },
-          {
-            "date": "2026-09-11",
-            "price": 3985,
-            "timestamp": "2026-09-11T13:34:40.850Z"
-          },
-          {
-            "date": "2026-09-12",
-            "price": 3985,
-            "timestamp": "2026-09-12T12:51:59.091Z"
-          },
-          {
-            "date": "2026-09-14",
-            "price": 4040,
-            "timestamp": "2026-09-14T15:53:48.582Z"
-          },
-          {
-            "date": "2026-09-15",
-            "price": 4040,
-            "timestamp": "2026-09-15T14:19:49.161Z"
-          },
-          {
-            "date": "2026-09-18",
-            "price": 3925,
-            "timestamp": "2026-09-18T13:36:22.648Z"
-          },
-          {
-            "date": "2026-09-19",
-            "price": 3900,
-            "timestamp": "2026-09-19T13:10:22.331Z"
-          },
-          {
-            "date": "2026-09-20",
-            "price": 3955,
-            "timestamp": "2026-09-20T13:35:16.050Z"
-          },
-          {
-            "date": "2026-10-16",
-            "price": 3705,
-            "timestamp": "2026-10-16T13:57:53.806Z"
-          },
-          {
-            "date": "2026-10-20",
-            "price": 3715,
-            "timestamp": "2026-10-20T14:18:44.543Z"
-          },
-          {
-            "date": "2026-11-25",
-            "price": 3640,
-            "timestamp": "2026-11-25T19:16:27.093Z"
+            "date": "2026-12-24",
+            "price": 3960,
+            "timestamp": "2026-12-24T16:30:34.180Z"
           }
         ]
       },
@@ -2034,7 +1322,7 @@
         "bathrooms": 1,
         "squareFeet": 765,
         "floor": 10,
-        "availableDate": "11/25/2026",
+        "availableDate": "12/24/2026",
         "floorPlan": {
           "name": "1 bed - Floor 10",
           "sqft": 765
@@ -2053,11 +1341,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3120,
+        "price": 3130,
         "source": "EquityApartments.com",
         "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
         "status": "active",
-        "lastSeen": "2026-11-25",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-09-04",
         "priceHistory": [
           {
@@ -2124,205 +1412,11 @@
             "date": "2026-11-25",
             "price": 3120,
             "timestamp": "2026-11-25T19:16:27.081Z"
-          }
-        ]
-      },
-      {
-        "id": "1-2bd-2ba-1200-f15",
-        "buildingId": 1,
-        "buildingName": "Emerson Place",
-        "address": "1 Emerson Pl",
-        "unitType": "twoBed",
-        "bedrooms": 2,
-        "bathrooms": 2,
-        "squareFeet": 1200,
-        "floor": 15,
-        "availableDate": "11/26/2026",
-        "floorPlan": {
-          "name": "2 bed - Floor 15",
-          "sqft": 1200
-        },
-        "amenities": [
-          "furnished"
-        ],
-        "features": {
-          "hasWasherDryer": false,
-          "hasBalcony": false,
-          "hasDishwasher": false,
-          "hasAC": false,
-          "hasParkingIncluded": false,
-          "hasGym": false,
-          "hasPool": false,
-          "hasHardwood": false,
-          "isPetFriendly": false
-        },
-        "price": 3790,
-        "source": "EquityApartments.com",
-        "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
-        "status": "active",
-        "lastSeen": "2026-11-25",
-        "createdDate": "2026-09-04",
-        "priceHistory": [
-          {
-            "date": "2026-09-04",
-            "price": 4125,
-            "timestamp": "2026-09-04T13:32:48.101Z"
           },
           {
-            "date": "2026-09-07",
-            "price": 4130,
-            "timestamp": "2026-09-07T15:03:50.841Z"
-          },
-          {
-            "date": "2026-09-09",
-            "price": 4025,
-            "timestamp": "2026-09-09T13:43:43.412Z"
-          },
-          {
-            "date": "2026-09-11",
-            "price": 4020,
-            "timestamp": "2026-09-11T13:34:40.855Z"
-          },
-          {
-            "date": "2026-09-12",
-            "price": 4020,
-            "timestamp": "2026-09-12T12:51:59.097Z"
-          },
-          {
-            "date": "2026-09-14",
-            "price": 4070,
-            "timestamp": "2026-09-14T15:53:48.586Z"
-          },
-          {
-            "date": "2026-09-15",
-            "price": 4070,
-            "timestamp": "2026-09-15T14:19:49.167Z"
-          },
-          {
-            "date": "2026-09-18",
-            "price": 3950,
-            "timestamp": "2026-09-18T13:36:22.653Z"
-          },
-          {
-            "date": "2026-09-19",
-            "price": 3940,
-            "timestamp": "2026-09-19T13:10:22.335Z"
-          },
-          {
-            "date": "2026-09-20",
-            "price": 3985,
-            "timestamp": "2026-09-20T13:35:16.058Z"
-          },
-          {
-            "date": "2026-10-16",
-            "price": 3855,
-            "timestamp": "2026-10-16T13:57:53.813Z"
-          },
-          {
-            "date": "2026-10-20",
-            "price": 3865,
-            "timestamp": "2026-10-20T14:18:44.549Z"
-          },
-          {
-            "date": "2026-11-25",
-            "price": 3790,
-            "timestamp": "2026-11-25T19:16:27.099Z"
-          }
-        ]
-      },
-      {
-        "id": "1-0bd-1ba-610-f9",
-        "buildingId": 1,
-        "buildingName": "Emerson Place",
-        "address": "1 Emerson Pl",
-        "unitType": "studio",
-        "bedrooms": 0,
-        "bathrooms": 1,
-        "squareFeet": 610,
-        "floor": 9,
-        "availableDate": "12/2/2026",
-        "floorPlan": {
-          "name": "studio - Floor 9",
-          "sqft": 610
-        },
-        "amenities": [
-          "furnished"
-        ],
-        "features": {
-          "hasWasherDryer": false,
-          "hasBalcony": false,
-          "hasDishwasher": false,
-          "hasAC": false,
-          "hasParkingIncluded": false,
-          "hasGym": false,
-          "hasPool": false,
-          "hasHardwood": false,
-          "isPetFriendly": false
-        },
-        "price": 2680,
-        "source": "EquityApartments.com",
-        "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
-        "status": "active",
-        "lastSeen": "2026-11-25",
-        "createdDate": "2026-10-16",
-        "priceHistory": [
-          {
-            "date": "2026-10-16",
-            "price": 2470,
-            "timestamp": "2026-10-16T13:57:53.764Z"
-          },
-          {
-            "date": "2026-10-20",
-            "price": 2495,
-            "timestamp": "2026-10-20T14:18:44.506Z"
-          },
-          {
-            "date": "2026-11-25",
-            "price": 2680,
-            "timestamp": "2026-11-25T19:16:26.699Z"
-          }
-        ]
-      },
-      {
-        "id": "1-0bd-1ba-610-f12",
-        "buildingId": 1,
-        "buildingName": "Emerson Place",
-        "address": "1 Emerson Pl",
-        "unitType": "studio",
-        "bedrooms": 0,
-        "bathrooms": 1,
-        "squareFeet": 610,
-        "floor": 12,
-        "availableDate": "11/25/2026",
-        "floorPlan": {
-          "name": "studio - Floor 12",
-          "sqft": 610
-        },
-        "amenities": [
-          "furnished"
-        ],
-        "features": {
-          "hasWasherDryer": false,
-          "hasBalcony": false,
-          "hasDishwasher": false,
-          "hasAC": false,
-          "hasParkingIncluded": false,
-          "hasGym": false,
-          "hasPool": false,
-          "hasHardwood": false,
-          "isPetFriendly": false
-        },
-        "price": 2705,
-        "source": "EquityApartments.com",
-        "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
-        "status": "active",
-        "lastSeen": "2026-11-25",
-        "createdDate": "2026-11-25",
-        "priceHistory": [
-          {
-            "date": "2026-11-25",
-            "price": 2705,
-            "timestamp": "2026-11-25T19:16:26.701Z"
+            "date": "2026-12-24",
+            "price": 3130,
+            "timestamp": "2026-12-24T16:30:34.161Z"
           }
         ]
       },
@@ -2336,7 +1430,7 @@
         "bathrooms": 1,
         "squareFeet": 665,
         "floor": 5,
-        "availableDate": "11/25/2026",
+        "availableDate": "12/24/2026",
         "floorPlan": {
           "name": "studio - Floor 5",
           "sqft": 665
@@ -2355,17 +1449,22 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 2865,
+        "price": 2830,
         "source": "EquityApartments.com",
         "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
         "status": "active",
-        "lastSeen": "2026-11-25",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-11-25",
         "priceHistory": [
           {
             "date": "2026-11-25",
             "price": 2865,
             "timestamp": "2026-11-25T19:16:26.703Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 2830,
+            "timestamp": "2026-12-24T16:30:34.143Z"
           }
         ]
       },
@@ -2379,7 +1478,7 @@
         "bathrooms": 1,
         "squareFeet": 665,
         "floor": 18,
-        "availableDate": "12/8/2026",
+        "availableDate": "12/24/2026",
         "floorPlan": {
           "name": "studio - Floor 18",
           "sqft": 665
@@ -2398,17 +1497,22 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 2940,
+        "price": 2910,
         "source": "EquityApartments.com",
         "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
         "status": "active",
-        "lastSeen": "2026-11-25",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-11-25",
         "priceHistory": [
           {
             "date": "2026-11-25",
             "price": 2940,
             "timestamp": "2026-11-25T19:16:27.071Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 2910,
+            "timestamp": "2026-12-24T16:30:34.152Z"
           }
         ]
       },
@@ -2422,7 +1526,7 @@
         "bathrooms": 1,
         "squareFeet": 800,
         "floor": 5,
-        "availableDate": "11/25/2026",
+        "availableDate": "12/24/2026",
         "floorPlan": {
           "name": "1 bed - Floor 5",
           "sqft": 800
@@ -2441,103 +1545,22 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3050,
+        "price": 3060,
         "source": "EquityApartments.com",
         "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
         "status": "active",
-        "lastSeen": "2026-11-25",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-11-25",
         "priceHistory": [
           {
             "date": "2026-11-25",
             "price": 3050,
             "timestamp": "2026-11-25T19:16:27.073Z"
-          }
-        ]
-      },
-      {
-        "id": "1-1bd-1ba-865-f19",
-        "buildingId": 1,
-        "buildingName": "Emerson Place",
-        "address": "1 Emerson Pl",
-        "unitType": "oneBed",
-        "bedrooms": 1,
-        "bathrooms": 1,
-        "squareFeet": 865,
-        "floor": 19,
-        "availableDate": "11/30/2026",
-        "floorPlan": {
-          "name": "1 bed - Floor 19",
-          "sqft": 865
-        },
-        "amenities": [
-          "furnished"
-        ],
-        "features": {
-          "hasWasherDryer": false,
-          "hasBalcony": false,
-          "hasDishwasher": false,
-          "hasAC": false,
-          "hasParkingIncluded": false,
-          "hasGym": false,
-          "hasPool": false,
-          "hasHardwood": false,
-          "isPetFriendly": false
-        },
-        "price": 3205,
-        "source": "EquityApartments.com",
-        "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
-        "status": "active",
-        "lastSeen": "2026-11-25",
-        "createdDate": "2026-11-25",
-        "priceHistory": [
+          },
           {
-            "date": "2026-11-25",
-            "price": 3205,
-            "timestamp": "2026-11-25T19:16:27.087Z"
-          }
-        ]
-      },
-      {
-        "id": "1-1bd-1ba-910-f16",
-        "buildingId": 1,
-        "buildingName": "Emerson Place",
-        "address": "1 Emerson Pl",
-        "unitType": "oneBed",
-        "bedrooms": 1,
-        "bathrooms": 1,
-        "squareFeet": 910,
-        "floor": 16,
-        "availableDate": "11/27/2026",
-        "floorPlan": {
-          "name": "1 bed - Floor 16",
-          "sqft": 910
-        },
-        "amenities": [
-          "furnished"
-        ],
-        "features": {
-          "hasWasherDryer": false,
-          "hasBalcony": false,
-          "hasDishwasher": false,
-          "hasAC": false,
-          "hasParkingIncluded": false,
-          "hasGym": false,
-          "hasPool": false,
-          "hasHardwood": false,
-          "isPetFriendly": false
-        },
-        "price": 3260,
-        "source": "EquityApartments.com",
-        "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
-        "status": "active",
-        "lastSeen": "2026-11-25",
-        "createdDate": "2026-11-25",
-        "priceHistory": [
-          {
-            "date": "2026-11-25",
-            "price": 3260,
-            "timestamp": "2026-11-25T19:16:27.091Z"
+            "date": "2026-12-24",
+            "price": 3060,
+            "timestamp": "2026-12-24T16:30:34.155Z"
           }
         ]
       },
@@ -2570,17 +1593,280 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3755,
+        "price": 3890,
         "source": "EquityApartments.com",
         "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
         "status": "active",
-        "lastSeen": "2026-11-25",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-11-25",
         "priceHistory": [
           {
             "date": "2026-11-25",
             "price": 3755,
             "timestamp": "2026-11-25T19:16:27.095Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3890,
+            "timestamp": "2026-12-24T16:30:34.175Z"
+          }
+        ]
+      },
+      {
+        "id": "1-0bd-1ba-610-f6",
+        "buildingId": 1,
+        "buildingName": "Emerson Place",
+        "address": "1 Emerson Pl",
+        "unitType": "studio",
+        "bedrooms": 0,
+        "bathrooms": 1,
+        "squareFeet": 610,
+        "floor": 6,
+        "availableDate": "2/11/2027",
+        "floorPlan": {
+          "name": "studio - Floor 6",
+          "sqft": 610
+        },
+        "amenities": [
+          "furnished"
+        ],
+        "features": {
+          "hasWasherDryer": false,
+          "hasBalcony": false,
+          "hasDishwasher": false,
+          "hasAC": false,
+          "hasParkingIncluded": false,
+          "hasGym": false,
+          "hasPool": false,
+          "hasHardwood": false,
+          "isPetFriendly": false
+        },
+        "price": 2635,
+        "source": "EquityApartments.com",
+        "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
+        "status": "active",
+        "lastSeen": "2026-12-24",
+        "createdDate": "2026-12-24",
+        "priceHistory": [
+          {
+            "date": "2026-12-24",
+            "price": 2635,
+            "timestamp": "2026-12-24T16:30:34.135Z"
+          }
+        ]
+      },
+      {
+        "id": "1-0bd-1ba-610-f14",
+        "buildingId": 1,
+        "buildingName": "Emerson Place",
+        "address": "1 Emerson Pl",
+        "unitType": "studio",
+        "bedrooms": 0,
+        "bathrooms": 1,
+        "squareFeet": 610,
+        "floor": 14,
+        "availableDate": "1/7/2027",
+        "floorPlan": {
+          "name": "studio - Floor 14",
+          "sqft": 610
+        },
+        "amenities": [
+          "furnished"
+        ],
+        "features": {
+          "hasWasherDryer": false,
+          "hasBalcony": false,
+          "hasDishwasher": false,
+          "hasAC": false,
+          "hasParkingIncluded": false,
+          "hasGym": false,
+          "hasPool": false,
+          "hasHardwood": false,
+          "isPetFriendly": false
+        },
+        "price": 2685,
+        "source": "EquityApartments.com",
+        "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
+        "status": "active",
+        "lastSeen": "2026-12-24",
+        "createdDate": "2026-12-24",
+        "priceHistory": [
+          {
+            "date": "2026-12-24",
+            "price": 2685,
+            "timestamp": "2026-12-24T16:30:34.137Z"
+          }
+        ]
+      },
+      {
+        "id": "1-0bd-1ba-610-f8",
+        "buildingId": 1,
+        "buildingName": "Emerson Place",
+        "address": "1 Emerson Pl",
+        "unitType": "studio",
+        "bedrooms": 0,
+        "bathrooms": 1,
+        "squareFeet": 610,
+        "floor": 8,
+        "availableDate": "12/24/2026",
+        "floorPlan": {
+          "name": "studio - Floor 8",
+          "sqft": 610
+        },
+        "amenities": [
+          "furnished"
+        ],
+        "features": {
+          "hasWasherDryer": false,
+          "hasBalcony": false,
+          "hasDishwasher": false,
+          "hasAC": false,
+          "hasParkingIncluded": false,
+          "hasGym": false,
+          "hasPool": false,
+          "hasHardwood": false,
+          "isPetFriendly": false
+        },
+        "price": 2750,
+        "source": "EquityApartments.com",
+        "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
+        "status": "active",
+        "lastSeen": "2026-12-24",
+        "createdDate": "2026-12-24",
+        "priceHistory": [
+          {
+            "date": "2026-12-24",
+            "price": 2750,
+            "timestamp": "2026-12-24T16:30:34.140Z"
+          }
+        ]
+      },
+      {
+        "id": "1-0bd-1ba-665-f14",
+        "buildingId": 1,
+        "buildingName": "Emerson Place",
+        "address": "1 Emerson Pl",
+        "unitType": "studio",
+        "bedrooms": 0,
+        "bathrooms": 1,
+        "squareFeet": 665,
+        "floor": 14,
+        "availableDate": "2/18/2027",
+        "floorPlan": {
+          "name": "studio - Floor 14",
+          "sqft": 665
+        },
+        "amenities": [
+          "furnished"
+        ],
+        "features": {
+          "hasWasherDryer": false,
+          "hasBalcony": false,
+          "hasDishwasher": false,
+          "hasAC": false,
+          "hasParkingIncluded": false,
+          "hasGym": false,
+          "hasPool": false,
+          "hasHardwood": false,
+          "isPetFriendly": false
+        },
+        "price": 2895,
+        "source": "EquityApartments.com",
+        "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
+        "status": "active",
+        "lastSeen": "2026-12-24",
+        "createdDate": "2026-12-24",
+        "priceHistory": [
+          {
+            "date": "2026-12-24",
+            "price": 2895,
+            "timestamp": "2026-12-24T16:30:34.149Z"
+          }
+        ]
+      },
+      {
+        "id": "1-1bd-1ba-865-f7",
+        "buildingId": 1,
+        "buildingName": "Emerson Place",
+        "address": "1 Emerson Pl",
+        "unitType": "oneBed",
+        "bedrooms": 1,
+        "bathrooms": 1,
+        "squareFeet": 865,
+        "floor": 7,
+        "availableDate": "2/26/2027",
+        "floorPlan": {
+          "name": "1 bed - Floor 7",
+          "sqft": 865
+        },
+        "amenities": [
+          "furnished"
+        ],
+        "features": {
+          "hasWasherDryer": false,
+          "hasBalcony": false,
+          "hasDishwasher": false,
+          "hasAC": false,
+          "hasParkingIncluded": false,
+          "hasGym": false,
+          "hasPool": false,
+          "hasHardwood": false,
+          "isPetFriendly": false
+        },
+        "price": 3200,
+        "source": "EquityApartments.com",
+        "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
+        "status": "active",
+        "lastSeen": "2026-12-24",
+        "createdDate": "2026-12-24",
+        "priceHistory": [
+          {
+            "date": "2026-12-24",
+            "price": 3200,
+            "timestamp": "2026-12-24T16:30:34.170Z"
+          }
+        ]
+      },
+      {
+        "id": "1-2bd-2ba-1220-f10",
+        "buildingId": 1,
+        "buildingName": "Emerson Place",
+        "address": "1 Emerson Pl",
+        "unitType": "twoBed",
+        "bedrooms": 2,
+        "bathrooms": 2,
+        "squareFeet": 1220,
+        "floor": 10,
+        "availableDate": "1/2/2027",
+        "floorPlan": {
+          "name": "2 bed - Floor 10",
+          "sqft": 1220
+        },
+        "amenities": [
+          "furnished"
+        ],
+        "features": {
+          "hasWasherDryer": false,
+          "hasBalcony": false,
+          "hasDishwasher": false,
+          "hasAC": false,
+          "hasParkingIncluded": false,
+          "hasGym": false,
+          "hasPool": false,
+          "hasHardwood": false,
+          "isPetFriendly": false
+        },
+        "price": 3915,
+        "source": "EquityApartments.com",
+        "url": "https://www.equityapartments.com/boston/west-end/emerson-place-apartments",
+        "status": "active",
+        "lastSeen": "2026-12-24",
+        "createdDate": "2026-12-24",
+        "priceHistory": [
+          {
+            "date": "2026-12-24",
+            "price": 3915,
+            "timestamp": "2026-12-24T16:30:34.177Z"
           }
         ]
       }
@@ -6502,7 +5788,7 @@
         "bathrooms": 1,
         "squareFeet": 527,
         "floor": 34,
-        "availableDate": "12/24/2026",
+        "availableDate": "12/25/2026",
         "floorPlan": {
           "name": "S6-526",
           "sqft": 527
@@ -6521,11 +5807,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3540,
+        "price": 3545,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-05-31",
         "priceHistory": [
           {
@@ -7552,6 +6838,11 @@
             "date": "2026-12-23",
             "price": 3540,
             "timestamp": "2026-12-23T16:39:04.423Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3545,
+            "timestamp": "2026-12-24T16:31:17.615Z"
           }
         ]
       },
@@ -7565,7 +6856,7 @@
         "bathrooms": 1,
         "squareFeet": 690,
         "floor": 34,
-        "availableDate": "12/24/2026",
+        "availableDate": "12/25/2026",
         "floorPlan": {
           "name": "A3-684-690",
           "sqft": 690
@@ -7584,11 +6875,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3915,
+        "price": 3905,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-07-21",
         "priceHistory": [
           {
@@ -8360,6 +7651,11 @@
             "date": "2026-12-23",
             "price": 3915,
             "timestamp": "2026-12-23T16:39:04.435Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3905,
+            "timestamp": "2026-12-24T16:31:17.626Z"
           }
         ]
       },
@@ -8373,7 +7669,7 @@
         "bathrooms": 1,
         "squareFeet": 498,
         "floor": 32,
-        "availableDate": "12/24/2026",
+        "availableDate": "12/25/2026",
         "floorPlan": {
           "name": "S3-490-498",
           "sqft": 498
@@ -8392,11 +7688,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3165,
+        "price": 3170,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-08-23",
         "priceHistory": [
           {
@@ -9003,6 +8299,11 @@
             "date": "2026-12-23",
             "price": 3165,
             "timestamp": "2026-12-23T16:39:04.404Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3170,
+            "timestamp": "2026-12-24T16:31:17.597Z"
           }
         ]
       },
@@ -9016,7 +8317,7 @@
         "bathrooms": 1,
         "squareFeet": 527,
         "floor": 30,
-        "availableDate": "12/24/2026",
+        "availableDate": "12/25/2026",
         "floorPlan": {
           "name": "S6-526",
           "sqft": 527
@@ -9035,11 +8336,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3280,
+        "price": 3285,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-09-03",
         "priceHistory": [
           {
@@ -9591,6 +8892,11 @@
             "date": "2026-12-23",
             "price": 3280,
             "timestamp": "2026-12-23T16:39:04.412Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3285,
+            "timestamp": "2026-12-24T16:31:17.602Z"
           }
         ]
       },
@@ -9604,7 +8910,7 @@
         "bathrooms": 2,
         "squareFeet": 1704,
         "floor": 38,
-        "availableDate": "12/24/2026",
+        "availableDate": "12/25/2026",
         "floorPlan": {
           "name": "C2-104-1713-Sig",
           "sqft": 1704
@@ -9623,11 +8929,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 9770,
+        "price": 9760,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-09-17",
         "priceHistory": [
           {
@@ -10109,6 +9415,11 @@
             "date": "2026-12-23",
             "price": 9770,
             "timestamp": "2026-12-23T16:39:04.462Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 9760,
+            "timestamp": "2026-12-24T16:31:17.672Z"
           }
         ]
       },
@@ -10122,7 +9433,7 @@
         "bathrooms": 1,
         "squareFeet": 744,
         "floor": 30,
-        "availableDate": "12/24/2026",
+        "availableDate": "12/25/2026",
         "floorPlan": {
           "name": "A6-738-744",
           "sqft": 744
@@ -10141,11 +9452,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3810,
+        "price": 3800,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-10-07",
         "priceHistory": [
           {
@@ -10527,6 +9838,11 @@
             "date": "2026-12-23",
             "price": 3810,
             "timestamp": "2026-12-23T16:39:04.433Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3800,
+            "timestamp": "2026-12-24T16:31:17.624Z"
           }
         ]
       },
@@ -10540,7 +9856,7 @@
         "bathrooms": 2,
         "squareFeet": 1064,
         "floor": 37,
-        "availableDate": "12/24/2026",
+        "availableDate": "12/25/2026",
         "floorPlan": {
           "name": "B2-1064-HC-Sig",
           "sqft": 1064
@@ -10559,11 +9875,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 5040,
+        "price": 5060,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-10-15",
         "priceHistory": [
           {
@@ -10905,6 +10221,11 @@
             "date": "2026-12-23",
             "price": 5040,
             "timestamp": "2026-12-23T16:39:04.450Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 5060,
+            "timestamp": "2026-12-24T16:31:17.660Z"
           }
         ]
       },
@@ -10918,7 +10239,7 @@
         "bathrooms": 1,
         "squareFeet": 690,
         "floor": 33,
-        "availableDate": "12/24/2026",
+        "availableDate": "12/25/2026",
         "floorPlan": {
           "name": "A3-690",
           "sqft": 690
@@ -10937,11 +10258,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3985,
+        "price": 3975,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-10-22",
         "priceHistory": [
           {
@@ -11248,6 +10569,11 @@
             "date": "2026-12-23",
             "price": 3985,
             "timestamp": "2026-12-23T16:39:04.437Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3975,
+            "timestamp": "2026-12-24T16:31:17.627Z"
           }
         ]
       },
@@ -11280,11 +10606,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 5820,
+        "price": 5810,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-10-26",
         "priceHistory": [
           {
@@ -11571,6 +10897,11 @@
             "date": "2026-12-23",
             "price": 5820,
             "timestamp": "2026-12-23T16:39:04.455Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 5810,
+            "timestamp": "2026-12-24T16:31:17.666Z"
           }
         ]
       },
@@ -11603,11 +10934,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3775,
+        "price": 3770,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-10-29",
         "priceHistory": [
           {
@@ -11879,6 +11210,11 @@
             "date": "2026-12-23",
             "price": 3775,
             "timestamp": "2026-12-23T16:39:04.430Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3770,
+            "timestamp": "2026-12-24T16:31:17.620Z"
           }
         ]
       },
@@ -11911,11 +11247,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3175,
+        "price": 3180,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-10-31",
         "priceHistory": [
           {
@@ -12177,6 +11513,11 @@
             "date": "2026-12-23",
             "price": 3175,
             "timestamp": "2026-12-23T16:39:04.407Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3180,
+            "timestamp": "2026-12-24T16:31:17.599Z"
           }
         ]
       },
@@ -12209,11 +11550,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 2990,
+        "price": 2995,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-11-11",
         "priceHistory": [
           {
@@ -12420,6 +11761,11 @@
             "date": "2026-12-23",
             "price": 2990,
             "timestamp": "2026-12-23T16:39:04.397Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 2995,
+            "timestamp": "2026-12-24T16:31:17.592Z"
           }
         ]
       },
@@ -12452,11 +11798,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 4355,
+        "price": 4375,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-11-16",
         "priceHistory": [
           {
@@ -12638,6 +11984,11 @@
             "date": "2026-12-23",
             "price": 4355,
             "timestamp": "2026-12-23T16:39:04.445Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 4375,
+            "timestamp": "2026-12-24T16:31:17.658Z"
           }
         ]
       },
@@ -12670,11 +12021,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3670,
+        "price": 3665,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-11-17",
         "priceHistory": [
           {
@@ -12851,6 +12202,11 @@
             "date": "2026-12-23",
             "price": 3670,
             "timestamp": "2026-12-23T16:39:04.428Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3665,
+            "timestamp": "2026-12-24T16:31:17.618Z"
           }
         ]
       },
@@ -12864,7 +12220,7 @@
         "bathrooms": 1,
         "squareFeet": 707,
         "floor": 33,
-        "availableDate": "12/24/2026",
+        "availableDate": "12/25/2026",
         "floorPlan": {
           "name": "A4-707",
           "sqft": 707
@@ -12883,11 +12239,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 4375,
+        "price": 4365,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-11-17",
         "priceHistory": [
           {
@@ -13064,6 +12420,11 @@
             "date": "2026-12-23",
             "price": 4375,
             "timestamp": "2026-12-23T16:39:04.447Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 4365,
+            "timestamp": "2026-12-24T16:31:17.654Z"
           }
         ]
       },
@@ -13077,7 +12438,7 @@
         "bathrooms": 1,
         "squareFeet": 744,
         "floor": 15,
-        "availableDate": "12/24/2026",
+        "availableDate": "12/25/2026",
         "floorPlan": {
           "name": "A6-738-744",
           "sqft": 744
@@ -13096,11 +12457,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3530,
+        "price": 3520,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-11-20",
         "priceHistory": [
           {
@@ -13262,6 +12623,11 @@
             "date": "2026-12-23",
             "price": 3530,
             "timestamp": "2026-12-23T16:39:04.420Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3520,
+            "timestamp": "2026-12-24T16:31:17.609Z"
           }
         ]
       },
@@ -13275,7 +12641,7 @@
         "bathrooms": 1,
         "squareFeet": 690,
         "floor": 35,
-        "availableDate": "12/24/2026",
+        "availableDate": "12/25/2026",
         "floorPlan": {
           "name": "A3-684-690",
           "sqft": 690
@@ -13294,11 +12660,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 4065,
+        "price": 4055,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-11-20",
         "priceHistory": [
           {
@@ -13460,6 +12826,11 @@
             "date": "2026-12-23",
             "price": 4065,
             "timestamp": "2026-12-23T16:39:04.438Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 4055,
+            "timestamp": "2026-12-24T16:31:17.629Z"
           }
         ]
       },
@@ -13492,11 +12863,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 5990,
+        "price": 5980,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-11-22",
         "priceHistory": [
           {
@@ -13648,6 +13019,11 @@
             "date": "2026-12-23",
             "price": 5990,
             "timestamp": "2026-12-23T16:39:04.458Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 5980,
+            "timestamp": "2026-12-24T16:31:17.669Z"
           }
         ]
       },
@@ -13680,11 +13056,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3370,
+        "price": 3375,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-11-23",
         "priceHistory": [
           {
@@ -13831,6 +13207,11 @@
             "date": "2026-12-23",
             "price": 3370,
             "timestamp": "2026-12-23T16:39:04.416Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3375,
+            "timestamp": "2026-12-24T16:31:17.605Z"
           }
         ]
       },
@@ -13863,11 +13244,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3025,
+        "price": 3030,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-11-24",
         "priceHistory": [
           {
@@ -14009,6 +13390,11 @@
             "date": "2026-12-23",
             "price": 3025,
             "timestamp": "2026-12-23T16:39:04.399Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3030,
+            "timestamp": "2026-12-24T16:31:17.594Z"
           }
         ]
       },
@@ -14022,7 +13408,7 @@
         "bathrooms": 2,
         "squareFeet": 1217,
         "floor": 11,
-        "availableDate": "12/24/2026",
+        "availableDate": "12/25/2026",
         "floorPlan": {
           "name": "C1-1206-1217",
           "sqft": 1217
@@ -14041,11 +13427,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 5648,
+        "price": 5637,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-11-24",
         "priceHistory": [
           {
@@ -14187,6 +13573,11 @@
             "date": "2026-12-23",
             "price": 5648,
             "timestamp": "2026-12-23T16:39:04.452Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 5637,
+            "timestamp": "2026-12-24T16:31:17.662Z"
           }
         ]
       },
@@ -14200,7 +13591,7 @@
         "bathrooms": 2,
         "squareFeet": 1259,
         "floor": 36,
-        "availableDate": "12/24/2026",
+        "availableDate": "12/25/2026",
         "floorPlan": {
           "name": "B7-1259",
           "sqft": 1259
@@ -14219,11 +13610,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 6090,
+        "price": 6110,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-11-24",
         "priceHistory": [
           {
@@ -14365,6 +13756,11 @@
             "date": "2026-12-23",
             "price": 6090,
             "timestamp": "2026-12-23T16:39:04.460Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 6110,
+            "timestamp": "2026-12-24T16:31:17.670Z"
           }
         ]
       },
@@ -14378,7 +13774,7 @@
         "bathrooms": 2,
         "squareFeet": 1704,
         "floor": 36,
-        "availableDate": "12/24/2026",
+        "availableDate": "12/25/2026",
         "floorPlan": {
           "name": "C2-104-1713-Sig",
           "sqft": 1704
@@ -14397,11 +13793,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 10270,
+        "price": 10260,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-11-30",
         "priceHistory": [
           {
@@ -14513,6 +13909,11 @@
             "date": "2026-12-23",
             "price": 10270,
             "timestamp": "2026-12-23T16:39:04.463Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 10260,
+            "timestamp": "2026-12-24T16:31:17.674Z"
           }
         ]
       },
@@ -14526,7 +13927,7 @@
         "bathrooms": 1,
         "squareFeet": 498,
         "floor": 35,
-        "availableDate": "12/24/2026",
+        "availableDate": "12/25/2026",
         "floorPlan": {
           "name": "S3-490-498",
           "sqft": 498
@@ -14545,11 +13946,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3190,
+        "price": 3195,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-12-04",
         "priceHistory": [
           {
@@ -14646,6 +14047,11 @@
             "date": "2026-12-23",
             "price": 3190,
             "timestamp": "2026-12-23T16:39:04.409Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3195,
+            "timestamp": "2026-12-24T16:31:17.600Z"
           }
         ]
       },
@@ -14678,11 +14084,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3570,
+        "price": 3565,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-12-05",
         "priceHistory": [
           {
@@ -14774,6 +14180,11 @@
             "date": "2026-12-23",
             "price": 3570,
             "timestamp": "2026-12-23T16:39:04.426Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3565,
+            "timestamp": "2026-12-24T16:31:17.617Z"
           }
         ]
       },
@@ -14806,11 +14217,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3515,
+        "price": 3510,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-12-10",
         "priceHistory": [
           {
@@ -14882,6 +14293,11 @@
             "date": "2026-12-23",
             "price": 3515,
             "timestamp": "2026-12-23T16:39:04.418Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3510,
+            "timestamp": "2026-12-24T16:31:17.607Z"
           }
         ]
       },
@@ -14914,11 +14330,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3540,
+        "price": 3535,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-12-10",
         "priceHistory": [
           {
@@ -14990,6 +14406,11 @@
             "date": "2026-12-23",
             "price": 3540,
             "timestamp": "2026-12-23T16:39:04.425Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3535,
+            "timestamp": "2026-12-24T16:31:17.613Z"
           }
         ]
       },
@@ -15003,7 +14424,7 @@
         "bathrooms": 2,
         "squareFeet": 1320,
         "floor": 37,
-        "availableDate": "12/24/2026",
+        "availableDate": "12/25/2026",
         "floorPlan": {
           "name": "B8-1320-Sig",
           "sqft": 1320
@@ -15022,11 +14443,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 5950,
+        "price": 5970,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-12-12",
         "priceHistory": [
           {
@@ -15088,6 +14509,11 @@
             "date": "2026-12-23",
             "price": 5950,
             "timestamp": "2026-12-23T16:39:04.457Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 5970,
+            "timestamp": "2026-12-24T16:31:17.667Z"
           }
         ]
       },
@@ -15101,7 +14527,7 @@
         "bathrooms": 2,
         "squareFeet": 1039,
         "floor": 20,
-        "availableDate": "12/24/2026",
+        "availableDate": "12/25/2026",
         "floorPlan": {
           "name": "B1-1031-1039",
           "sqft": 1039
@@ -15120,11 +14546,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 4160,
+        "price": 4180,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-12-16",
         "priceHistory": [
           {
@@ -15166,6 +14592,11 @@
             "date": "2026-12-23",
             "price": 4160,
             "timestamp": "2026-12-23T16:39:04.441Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 4180,
+            "timestamp": "2026-12-24T16:31:17.632Z"
           }
         ]
       },
@@ -15179,7 +14610,7 @@
         "bathrooms": 1,
         "squareFeet": 690,
         "floor": 32,
-        "availableDate": "12/24/2026",
+        "availableDate": "12/25/2026",
         "floorPlan": {
           "name": "f-A3-684-690",
           "sqft": 690
@@ -15198,11 +14629,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3805,
+        "price": 3795,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-12-16",
         "priceHistory": [
           {
@@ -15244,79 +14675,11 @@
             "date": "2026-12-23",
             "price": 3805,
             "timestamp": "2026-12-23T16:39:04.432Z"
-          }
-        ]
-      },
-      {
-        "id": "5-2bd-2ba-1073-f31",
-        "buildingId": 5,
-        "buildingName": "Avalon North Station",
-        "address": "40 Portland St",
-        "unitType": "twoBed",
-        "bedrooms": 2,
-        "bathrooms": 2,
-        "squareFeet": 1073,
-        "floor": 31,
-        "availableDate": "12/24/2026",
-        "floorPlan": {
-          "name": "B3-1065-1073",
-          "sqft": 1073
-        },
-        "amenities": [
-          "B3-1065-1073"
-        ],
-        "features": {
-          "hasWasherDryer": false,
-          "hasBalcony": false,
-          "hasDishwasher": false,
-          "hasAC": false,
-          "hasParkingIncluded": false,
-          "hasGym": false,
-          "hasPool": false,
-          "hasHardwood": false,
-          "isPetFriendly": false
-        },
-        "price": 4400,
-        "source": "AvalonCommunities.com",
-        "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
-        "status": "active",
-        "lastSeen": "2026-12-23",
-        "createdDate": "2026-12-17",
-        "priceHistory": [
-          {
-            "date": "2026-12-17",
-            "price": 4330,
-            "timestamp": "2026-12-17T15:49:55.523Z"
           },
           {
-            "date": "2026-12-18",
-            "price": 4335,
-            "timestamp": "2026-12-18T15:47:07.877Z"
-          },
-          {
-            "date": "2026-12-19",
-            "price": 4360,
-            "timestamp": "2026-12-19T15:00:15.652Z"
-          },
-          {
-            "date": "2026-12-20",
-            "price": 4390,
-            "timestamp": "2026-12-20T15:16:08.683Z"
-          },
-          {
-            "date": "2026-12-21",
-            "price": 4360,
-            "timestamp": "2026-12-21T18:58:55.346Z"
-          },
-          {
-            "date": "2026-12-22",
-            "price": 4355,
-            "timestamp": "2026-12-22T16:47:19.122Z"
-          },
-          {
-            "date": "2026-12-23",
-            "price": 4400,
-            "timestamp": "2026-12-23T16:39:04.448Z"
+            "date": "2026-12-24",
+            "price": 3795,
+            "timestamp": "2026-12-24T16:31:17.622Z"
           }
         ]
       },
@@ -15349,11 +14712,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 2710,
+        "price": 2715,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-12-18",
         "priceHistory": [
           {
@@ -15385,6 +14748,11 @@
             "date": "2026-12-23",
             "price": 2710,
             "timestamp": "2026-12-23T16:39:04.394Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 2715,
+            "timestamp": "2026-12-24T16:31:17.590Z"
           }
         ]
       },
@@ -15417,11 +14785,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3045,
+        "price": 3050,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-12-18",
         "priceHistory": [
           {
@@ -15453,6 +14821,11 @@
             "date": "2026-12-23",
             "price": 3045,
             "timestamp": "2026-12-23T16:39:04.401Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3050,
+            "timestamp": "2026-12-24T16:31:17.595Z"
           }
         ]
       },
@@ -15485,11 +14858,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3535,
+        "price": 3530,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-12-18",
         "priceHistory": [
           {
@@ -15521,6 +14894,11 @@
             "date": "2026-12-23",
             "price": 3535,
             "timestamp": "2026-12-23T16:39:04.421Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3530,
+            "timestamp": "2026-12-24T16:31:17.611Z"
           }
         ]
       },
@@ -15553,11 +14931,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 4080,
+        "price": 4075,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-12-18",
         "priceHistory": [
           {
@@ -15589,6 +14967,11 @@
             "date": "2026-12-23",
             "price": 4080,
             "timestamp": "2026-12-23T16:39:04.440Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 4075,
+            "timestamp": "2026-12-24T16:31:17.631Z"
           }
         ]
       },
@@ -15621,11 +15004,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 4345,
+        "price": 4365,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-12-18",
         "priceHistory": [
           {
@@ -15657,6 +15040,11 @@
             "date": "2026-12-23",
             "price": 4345,
             "timestamp": "2026-12-23T16:39:04.443Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 4365,
+            "timestamp": "2026-12-24T16:31:17.656Z"
           }
         ]
       },
@@ -15689,11 +15077,11 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 3335,
+        "price": 3330,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-12-19",
         "priceHistory": [
           {
@@ -15720,6 +15108,11 @@
             "date": "2026-12-23",
             "price": 3335,
             "timestamp": "2026-12-23T16:39:04.414Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 3330,
+            "timestamp": "2026-12-24T16:31:17.603Z"
           }
         ]
       },
@@ -15733,7 +15126,7 @@
         "bathrooms": 2,
         "squareFeet": 1217,
         "floor": 17,
-        "availableDate": "12/24/2026",
+        "availableDate": "12/25/2026",
         "floorPlan": {
           "name": "C1-1206-1217",
           "sqft": 1217
@@ -15752,17 +15145,65 @@
           "hasHardwood": false,
           "isPetFriendly": false
         },
-        "price": 5712,
+        "price": 5702,
         "source": "AvalonCommunities.com",
         "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
         "status": "active",
-        "lastSeen": "2026-12-23",
+        "lastSeen": "2026-12-24",
         "createdDate": "2026-12-23",
         "priceHistory": [
           {
             "date": "2026-12-23",
             "price": 5712,
             "timestamp": "2026-12-23T16:39:04.453Z"
+          },
+          {
+            "date": "2026-12-24",
+            "price": 5702,
+            "timestamp": "2026-12-24T16:31:17.664Z"
+          }
+        ]
+      },
+      {
+        "id": "5-1bd-1ba-773-f35",
+        "buildingId": 5,
+        "buildingName": "Avalon North Station",
+        "address": "40 Portland St",
+        "unitType": "oneBed",
+        "bedrooms": 1,
+        "bathrooms": 1,
+        "squareFeet": 773,
+        "floor": 35,
+        "availableDate": "12/25/2026",
+        "floorPlan": {
+          "name": "A7-763-773",
+          "sqft": 773
+        },
+        "amenities": [
+          "A7-763-773"
+        ],
+        "features": {
+          "hasWasherDryer": false,
+          "hasBalcony": false,
+          "hasDishwasher": false,
+          "hasAC": false,
+          "hasParkingIncluded": false,
+          "hasGym": false,
+          "hasPool": false,
+          "hasHardwood": false,
+          "isPetFriendly": false
+        },
+        "price": 4320,
+        "source": "AvalonCommunities.com",
+        "url": "https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station/",
+        "status": "active",
+        "lastSeen": "2026-12-24",
+        "createdDate": "2026-12-24",
+        "priceHistory": [
+          {
+            "date": "2026-12-24",
+            "price": 4320,
+            "timestamp": "2026-12-24T16:31:17.652Z"
           }
         ]
       }
